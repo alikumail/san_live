@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Send this site's address to YouTube, which requires it for embedded players -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>LearnGerman player</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+    #player { position: absolute; inset: 0; width: 100%; height: 100%; }
+  </style>
+</head>
+<body>
+  <div id="player"></div>
+  <script>
+    /*
+     * LearnGerman YouTube player page (used by the LearnGerman Fire TV app).
+     *
+     * YouTube's embedded player only plays inside a real website, so the app opens
+     * this page:   index.html?v=<video id>&start=<seconds>
+     *
+     * The app controls it with window.lg.toggle() / play() / pause() / seekBy(s) / seekTo(s),
+     * and the page reports back with messages:
+     *   {type:'state', state:'playing'|'paused'|'buffering'|'ended'}
+     *   {type:'time', t:<seconds>, d:<duration>}
+     *   {type:'error', message}
+     */
+    var params = new URLSearchParams(location.search);
+    var videoId = params.get('v');
+    var start = Math.max(0, Math.floor(Number(params.get('start')) || 0));
+    var player = null;
+
+    function send(msg) {
+      if (window.ReactNativeWebView) {
+        window.ReactNativeWebView.postMessage(JSON.stringify(msg));
+      }
+    }
+
+    var ERRORS = {
+      2: 'Invalid video',
+      5: 'This video cannot be played here',
+      100: 'This video was removed or is private',
+      101: 'The owner does not allow this video in other apps',
+      150: 'The owner does not allow this video in other apps',
+      153: 'YouTube could not identify the player page'
+    };
+
+    function reportTime() {
+      if (!player || !player.getCurrentTime) { return; }
+      send({ type: 'time', t: player.getCurrentTime() || 0, d: player.getDuration() || 0 });
+    }
+
+    // Commands from the app
+    window.lg = {
+      play: function () { player && player.playVideo(); },
+      pause: function () { player && player.pauseVideo(); },
+      toggle: function () {
+        if (!player) { return; }
+        if (player.getPlayerState() === YT.PlayerState.PLAYING) { player.pauseVideo(); } else { player.playVideo(); }
+      },
+      seekTo: function (s) {
+        if (!player) { return; }
+        var d = player.getDuration() || 0;
+        s = Math.max(0, d ? Math.min(s, d - 1) : s);
+        player.seekTo(s, true);
+        send({ type: 'time', t: s, d: d });
+      },
+      seekBy: function (delta) {
+        if (!player) { return; }
+        window.lg.seekTo((player.getCurrentTime() || 0) + delta);
+      }
+    };
+
+    if (!videoId) {
+      send({ type: 'error', message: 'No video given' });
+    } else {
+      window.onYouTubeIframeAPIReady = function () {
+        player = new YT.Player('player', {
+          width: '100%',
+          height: '100%',
+          videoId: videoId,
+          playerVars: {
+            autoplay: 1, controls: 0, playsinline: 1, rel: 0, modestbranding: 1,
+            iv_load_policy: 3, disablekb: 1, fs: 0, start: start, origin: location.origin
+          },
+          events: {
+            onReady: function (e) {
+              e.target.unMute();
+              e.target.setVolume(100);
+              e.target.playVideo();
+              reportTime();
+            },
+            onStateChange: function (e) {
+              var s = e.data;
+              if (s === YT.PlayerState.PLAYING) { send({ type: 'state', state: 'playing' }); }
+              else if (s === YT.PlayerState.PAUSED) { send({ type: 'state', state: 'paused' }); }
+              else if (s === YT.PlayerState.BUFFERING) { send({ type: 'state', state: 'buffering' }); }
+              else if (s === YT.PlayerState.ENDED) { reportTime(); send({ type: 'state', state: 'ended' }); }
+              reportTime();
+            },
+            onError: function (e) { send({ type: 'error', message: ERRORS[e.data] || ('YouTube error ' + e.data) }); }
+          }
+        });
+      };
+      setInterval(function () {
+        if (player && player.getPlayerState && player.getPlayerState() === YT.PlayerState.PLAYING) { reportTime(); }
+      }, 1000);
+
+      var tag = document.createElement('script');
+      tag.src = 'https://www.youtube.com/iframe_api';
+      tag.onerror = function () { send({ type: 'error', message: 'Could not reach YouTube' }); };
+      document.head.appendChild(tag);
+    }
+  </script>
+</body>
+</html>
