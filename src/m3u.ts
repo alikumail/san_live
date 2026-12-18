@@ -1,3 +1,5 @@
+import { getPlaylistText } from './playlistCache';
+
 export interface Channel {
   id: string;
   /** Stable key used for favorites: the tvg-id if the playlist has one, else the URL. */
@@ -121,12 +123,9 @@ export function getCategories(channels: Channel[]): string[] {
   return [ALL_CATEGORY, ...sorted];
 }
 
+/** A language's channels, from the copy kept on the device when there is one (see playlistCache). */
 export async function loadPlaylist(url: string): Promise<Channel[]> {
-  const response = await fetch(url);
-  if (!response.ok) {
-    throw new Error(`Playlist download failed (HTTP ${response.status})`);
-  }
-  const text = await response.text();
+  const text = await getPlaylistText(url);
   const channels = parseM3U(text);
   if (channels.length === 0) {
     throw new Error('The playlist has no channels');

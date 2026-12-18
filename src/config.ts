@@ -56,4 +56,4 @@ export const STREAM_START_TIMEOUT_MS = 20000;
  * opens this page. See youtube-player/SETUP.md. Must end with a slash.
  * Example: 'https://yourname.github.io/sanlive-player/'
  */
-export const YOUTUBE_PLAYER_PAGE = '';
+export const YOUTUBE_PLAYER_PAGE = 'https://alikumail.github.io/san_live/youtube-player/';

@@ -5,6 +5,7 @@ import FocusableCard from './components/FocusableCard';
 import { FAVORITES_OPTION, PLAYLISTS, PlaylistOption } from './config';
 import { favorites } from './favorites';
 import { Channel, FAVORITES_CATEGORY, loadPlaylist } from './m3u';
+import { prefetchPlaylists } from './playlistCache';
 import { livePlayer } from './player/LivePlayer';
 import { YOUTUBE_NEWS } from './youtube';
 import ChannelListScreen from './screens/ChannelListScreen';
@@ -22,6 +23,12 @@ export default function App() {
   const [playing, setPlaying] = useState<PlayingState | null>(null);
   const [lastCategory, setLastCategory] = useState(FAVORITES_CATEGORY);
   const [lastChannelId, setLastChannelId] = useState<string | undefined>();
+
+  // Shortly after start, download the channel lists in the background so they open instantly
+  useEffect(() => {
+    const timer = setTimeout(() => prefetchPlaylists(), 1500);
+    return () => clearTimeout(timer);
+  }, []);
 
   const load = useCallback((p: PlaylistOption) => {
     setLoadError(null);

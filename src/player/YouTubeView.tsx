@@ -48,6 +48,7 @@ export function YouTubeView({ channelId, style, compact }: Props) {
         setError(msg.error);
         setStatus('error');
       } else if (msg.state === 'playing') {
+        console.info(`[YouTubeView] ${channelId}: playing`);
         setStatus('playing');
       }
     } catch {

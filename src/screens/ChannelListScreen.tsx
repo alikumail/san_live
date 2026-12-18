@@ -2,6 +2,7 @@ import { HWEvent, useTVEventHandler } from '@amazon-devices/react-native-kepler'
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, FlatList, Image, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import FocusableCard from '../components/FocusableCard';
+import { channelHealth, useChannelHealthVersion } from '../channelHealth';
 import { PREVIEW_DELAY_MS } from '../config';
 import { favorites, useFavoritesVersion } from '../favorites';
 import { ALL_CATEGORY, Channel, FAVORITES_CATEGORY, getCategories } from '../m3u';
@@ -64,6 +65,7 @@ export default function ChannelListScreen({ title, channels, initialCategory, fo
     return categories.includes(initialCategory) ? initialCategory : ALL_CATEGORY;
   });
   const player = useLivePlayerState();
+  useChannelHealthVersion();
   // YouTube channels preview in a web view instead of the shared live player
   const [ytPreviewId, setYtPreviewId] = useState<string | null>(null);
 
@@ -80,6 +82,20 @@ export default function ChannelListScreen({ title, channels, initialCategory, fo
     }
     return category === ALL_CATEGORY ? channels : channels.filter((c) => c.categories.includes(category));
   }, [channels, category, favoriteChannels]);
+
+  // ---- Background check: mark offline channels, those on screen first -------
+  useEffect(() => {
+    channelHealth.check(visible);
+  }, [visible]);
+  useEffect(() => () => channelHealth.stop(), []);
+  // What a preview shows is the most reliable answer
+  useEffect(() => {
+    if (player.channel && player.status === 'playing') {
+      channelHealth.report(player.channel, 'online');
+    } else if (player.channel && player.status === 'error') {
+      channelHealth.report(player.channel, 'offline');
+    }
+  }, [player.channel, player.status]);
 
   // ---- Favorites: hold OK, or press Menu, on a channel to add/remove it --------
   const focusedChannel = useRef<Channel | null>(null);
@@ -229,6 +245,7 @@ export default function ChannelListScreen({ title, channels, initialCategory, fo
           renderItem={({ item, index }) => {
             const isPreview = player.channel?.id === item.id;
             const showVideo = isPreview && player.status === 'playing';
+            const knownOffline = !isPreview && channelHealth.get(item) === 'offline';
             return (
               <FocusableCard
                 style={{ width: cardWidth }}
@@ -248,7 +265,7 @@ export default function ChannelListScreen({ title, channels, initialCategory, fo
                         <YouTubeView compact channelId={item.youtubeChannelId} style={[styles.ytLayer, videoSize]} />
                       )}
                       {!showVideo && (
-                        <View style={[styles.logoLayer, videoSize]}>
+                        <View style={[styles.logoLayer, videoSize, knownOffline && styles.dimmed]}>
                           <ChannelLogo channel={item} size={videoSize} />
                         </View>
                       )}
@@ -260,6 +277,11 @@ export default function ChannelListScreen({ title, channels, initialCategory, fo
                       {isPreview && player.status === 'error' && (
                         <View style={[styles.statusLayer, videoSize]}>
                           <Text style={styles.offlineText}>Offline</Text>
+                        </View>
+                      )}
+                      {knownOffline && (
+                        <View style={styles.offlineBadge}>
+                          <Text style={styles.offlineBadgeText}>Offline</Text>
                         </View>
                       )}
                       {(favorites.isFavorite(item) || focused) && (
@@ -349,6 +371,17 @@ const styles = StyleSheet.create({
     zIndex: 2,
   },
   logoFallbackText: { color: COLORS.accent, fontSize: 64, fontWeight: 'bold' },
+  dimmed: { opacity: 0.35 },
+  offlineBadge: {
+    position: 'absolute',
+    left: 10,
+    bottom: 10,
+    backgroundColor: 'rgba(0,0,0,0.75)',
+    borderRadius: 6,
+    paddingHorizontal: 10,
+    paddingVertical: 4,
+  },
+  offlineBadgeText: { color: COLORS.error, fontSize: 18, fontWeight: 'bold' },
   offlineText: { color: COLORS.error, fontSize: 28, fontWeight: 'bold' },
   liveBadge: {
     position: 'absolute',
