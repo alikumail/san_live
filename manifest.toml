@@ -1,0 +1,75 @@
+schema-version = 1
+
+[package]
+id = "com.sanlive.iptv"     # Unique app id on Vega devices and the Appstore. Change before publishing if you like, but never after.
+title = "SanLive"           # Name shown on the Fire TV home screen and Appstore
+version = "1.0.0"
+icon = "@image/icon.png"
+
+[os.version]
+min = "2.0"
+target = "2.0"
+
+[components]
+[[components.interactive]]
+id = "com.sanlive.iptv.main"   # Must match "name" in app.json
+runtime-module = "/com.amazon.kepler.runtime.react_native_kepler_4@IReactNativeKepler_0"
+categories = ["com.amazon.category.main"]
+launch-type = "singleton"
+
+[processes]
+[[processes.group]]
+component-ids = ["com.sanlive.iptv.main"]
+
+[wants]
+# Media playback (W3C Media API + MSE / Shaka)
+[[wants.service]]
+id = "com.amazon.media.server"
+
+[[wants.service]]
+id = "com.amazon.media.playersession.service"
+
+[[wants.service]]
+id = "com.amazon.mediametrics.service"
+
+[[wants.service]]
+id = "com.amazon.mediabuffer.service"
+
+[[wants.service]]
+id = "com.amazon.mediatransform.service"
+
+[[wants.service]]
+id = "com.amazon.audio.stream"
+
+[[wants.service]]
+id = "com.amazon.audio.control"
+
+[[wants.privilege]]
+id = "com.amazon.devconf.privilege.accessibility"
+
+# Remote control input + network
+[[wants.service]]
+id = "com.amazon.inputd.service"
+
+[[wants.service]]
+id = "com.amazon.network.service"
+
+# WebView (YouTube Live channels use YouTube's embedded player)
+[[wants.service]]
+id = "com.amazon.webview.renderer_service"
+
+[[wants.service]]
+id = "com.amazon.inputmethod.service"
+
+[[wants.service]]
+id = "com.amazon.kepler.ucc.publisher"
+
+[[wants.service]]
+id = "com.amazon.gipc.uuid.*"
+
+[offers]
+[[offers.interaction]]
+id = "com.sanlive.iptv.main"
+
+[[offers.service]]
+id = "com.amazon.gipc.uuid.*"

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Send this site's address to YouTube, which requires it for embedded players -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>SanLive player</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+    #player { position: absolute; inset: 0; width: 100%; height: 100%; }
+  </style>
+</head>
+<body>
+  <div id="player"></div>
+  <script>
+    /*
+     * SanLive YouTube Live player page (used by the SanLive Fire TV app).
+     *
+     * YouTube's embedded player only plays inside a real website, so the app
+     * opens this page, and this page embeds YouTube's official IFrame player.
+     *
+     *   index.html?channel=<channel id>&v=<fallback live video id>
+     *
+     * Optional: put a YouTube Data API key below so the page always finds the
+     * channel's CURRENT live video (live video ids change when a stream restarts).
+     * Restrict the key to this website in Google Cloud. See SETUP.md.
+     */
+    var YOUTUBE_API_KEY = '';
+
+    var params = new URLSearchParams(location.search);
+    var channel = params.get('channel');
+    var fallbackVideoId = params.get('v');
+
+    // Tell the app what is happening (the app shows "loading" and errors itself)
+    function report(msg) {
+      document.title = 'status:' + JSON.stringify(msg);
+      if (window.ReactNativeWebView) {
+        window.ReactNativeWebView.postMessage(JSON.stringify(msg));
+      }
+    }
+
+    var ERRORS = {
+      2: 'Invalid video',
+      5: 'This video cannot be played here',
+      100: 'This channel is not live right now',
+      101: 'The channel does not allow playback in other apps',
+      150: 'The channel does not allow playback in other apps',
+      153: 'YouTube could not identify the player page'
+    };
+
+    // Finds the channel's current live video with the official YouTube Data API
+    function findLiveVideo() {
+      if (!YOUTUBE_API_KEY || !channel) {
+        return Promise.resolve(null);
+      }
+      // Each lookup uses 100 of the free 10,000 daily units: remember it for 30 minutes
+      var cacheKey = 'live:' + channel;
+      try {
+        var cached = JSON.parse(localStorage.getItem(cacheKey) || 'null');
+        if (cached && Date.now() - cached.at < 30 * 60 * 1000) {
+          return Promise.resolve(cached.id);
+        }
+      } catch (e) {}
+      var url = 'https://www.googleapis.com/youtube/v3/search?part=id&type=video&eventType=live' +
+        '&maxResults=1&channelId=' + encodeURIComponent(channel) + '&key=' + YOUTUBE_API_KEY;
+      return fetch(url)
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          var id = d.items && d.items[0] ? d.items[0].id.videoId : null;
+          if (id) {
+            try { localStorage.setItem(cacheKey, JSON.stringify({ id: id, at: Date.now() })); } catch (e) {}
+          }
+          return id;
+        })
+        .catch(function () { return null; });
+    }
+
+    var apiReady = new Promise(function (resolve) { window.onYouTubeIframeAPIReady = resolve; });
+
+    Promise.all([findLiveVideo(), apiReady]).then(function (results) {
+      var videoId = results[0] || fallbackVideoId;
+      if (!videoId) {
+        report({ error: 'This channel is not live right now' });
+        return;
+      }
+      report({ state: 'loading', videoId: videoId });
+      new YT.Player('player', {
+        width: '100%',
+        height: '100%',
+        videoId: videoId,
+        playerVars: { autoplay: 1, controls: 0, playsinline: 1, rel: 0, origin: location.origin },
+        events: {
+          onReady: function (e) { e.target.unMute(); e.target.setVolume(100); e.target.playVideo(); },
+          onStateChange: function (e) {
+            if (e.data === YT.PlayerState.PLAYING) { report({ state: 'playing' }); }
+          },
+          onError: function (e) { report({ error: ERRORS[e.data] || ('YouTube error ' + e.data) }); }
+        }
+      });
+    });
+
+    var tag = document.createElement('script');
+    tag.src = 'https://www.youtube.com/iframe_api';
+    tag.onerror = function () { report({ error: 'Could not reach YouTube' }); };
+    document.head.appendChild(tag);
+  </script>
+</body>
+</html>
