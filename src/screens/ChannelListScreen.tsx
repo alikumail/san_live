@@ -10,11 +10,12 @@ import { livePlayer } from '../player/LivePlayer';
 import { VideoSurface, useLivePlayerState } from '../player/VideoSurface';
 import { YouTubeView } from '../player/YouTubeView';
 import { COLORS } from '../theme';
+import { s } from '../scale';
 
 const COLUMNS = 3;
-const SIDEBAR_WIDTH = 340;
-const GRID_PADDING = 40;
-const CARD_GAP = 28;
+const SIDEBAR_WIDTH = s(340);
+const GRID_PADDING = s(40);
+const CARD_GAP = s(28);
 
 interface Props {
   /** Language name shown in the header, e.g. "Urdu". */
@@ -181,7 +182,7 @@ export default function ChannelListScreen({ title, channels, initialCategory, fo
   const gridWidth = width - SIDEBAR_WIDTH - GRID_PADDING * 2;
   const cardWidth = Math.floor((gridWidth - CARD_GAP * (COLUMNS - 1)) / COLUMNS);
   // Even pixel sizes: the video decoder works with even dimensions
-  const videoWidth = (cardWidth - 8) & ~1;
+  const videoWidth = (cardWidth - s(8)) & ~1;
   const videoSize = { width: videoWidth, height: Math.round((videoWidth * 9) / 16 / 2) * 2 };
   const focusIndex = Math.max(
     0,
@@ -241,7 +242,7 @@ export default function ChannelListScreen({ title, channels, initialCategory, fo
           numColumns={COLUMNS}
           keyExtractor={(c) => c.id}
           columnWrapperStyle={{ gap: CARD_GAP }}
-          contentContainerStyle={{ gap: CARD_GAP, paddingBottom: 80, paddingTop: 10 }}
+          contentContainerStyle={{ gap: CARD_GAP, paddingBottom: s(80), paddingTop: s(10) }}
           renderItem={({ item, index }) => {
             const isPreview = player.channel?.id === item.id;
             const showVideo = isPreview && player.status === 'playing';
@@ -331,24 +332,24 @@ const styles = StyleSheet.create({
   container: { flex: 1, flexDirection: 'row', backgroundColor: COLORS.background },
   sidebar: {
     width: SIDEBAR_WIDTH,
-    paddingTop: 48,
-    paddingHorizontal: 24,
+    paddingTop: s(48),
+    paddingHorizontal: s(24),
     backgroundColor: '#080E1A',
   },
-  appTitle: { color: COLORS.accent, fontSize: 44, fontWeight: 'bold', marginLeft: 12 },
-  subtitle: { color: COLORS.text, fontSize: 24, marginLeft: 12 },
-  backHint: { color: COLORS.textMuted, fontSize: 18, marginLeft: 12, marginTop: 4, marginBottom: 28 },
-  categoryItem: { marginBottom: 10, paddingVertical: 14, paddingHorizontal: 18 },
+  appTitle: { color: COLORS.accent, fontSize: s(44), fontWeight: 'bold', marginLeft: s(12) },
+  subtitle: { color: COLORS.text, fontSize: s(24), marginLeft: s(12) },
+  backHint: { color: COLORS.textMuted, fontSize: s(18), marginLeft: s(12), marginTop: s(4), marginBottom: s(28) },
+  categoryItem: { marginBottom: s(10), paddingVertical: s(14), paddingHorizontal: s(18) },
   categoryRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  categoryText: { color: COLORS.textMuted, fontSize: 26 },
+  categoryText: { color: COLORS.textMuted, fontSize: s(26) },
   categoryTextActive: { color: COLORS.text, fontWeight: 'bold' },
-  categoryCount: { color: COLORS.textMuted, fontSize: 20 },
-  gridArea: { flex: 1, paddingHorizontal: GRID_PADDING, paddingTop: 48 },
-  gridTitle: { color: COLORS.text, fontSize: 36, fontWeight: 'bold', marginBottom: 18 },
+  categoryCount: { color: COLORS.textMuted, fontSize: s(20) },
+  gridArea: { flex: 1, paddingHorizontal: GRID_PADDING, paddingTop: s(48) },
+  gridTitle: { color: COLORS.text, fontSize: s(36), fontWeight: 'bold', marginBottom: s(18) },
   videoBox: {
     backgroundColor: '#000',
-    borderTopLeftRadius: 8,
-    borderTopRightRadius: 8,
+    borderTopLeftRadius: s(8),
+    borderTopRightRadius: s(8),
     overflow: 'hidden',
   },
   surface: { position: 'absolute', top: 0, left: 0, zIndex: 0 },
@@ -370,64 +371,64 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(0,0,0,0.45)',
     zIndex: 2,
   },
-  logoFallbackText: { color: COLORS.accent, fontSize: 64, fontWeight: 'bold' },
+  logoFallbackText: { color: COLORS.accent, fontSize: s(64), fontWeight: 'bold' },
   dimmed: { opacity: 0.35 },
   offlineBadge: {
     position: 'absolute',
-    left: 10,
-    bottom: 10,
+    left: s(10),
+    bottom: s(10),
     backgroundColor: 'rgba(0,0,0,0.75)',
-    borderRadius: 6,
-    paddingHorizontal: 10,
-    paddingVertical: 4,
+    borderRadius: s(6),
+    paddingHorizontal: s(10),
+    paddingVertical: s(4),
   },
-  offlineBadgeText: { color: COLORS.error, fontSize: 18, fontWeight: 'bold' },
-  offlineText: { color: COLORS.error, fontSize: 28, fontWeight: 'bold' },
+  offlineBadgeText: { color: COLORS.error, fontSize: s(18), fontWeight: 'bold' },
+  offlineText: { color: COLORS.error, fontSize: s(28), fontWeight: 'bold' },
   liveBadge: {
     position: 'absolute',
-    top: 12,
-    left: 12,
+    top: s(12),
+    left: s(12),
     backgroundColor: '#DC2626',
-    borderRadius: 6,
-    paddingHorizontal: 10,
-    paddingVertical: 4,
+    borderRadius: s(6),
+    paddingHorizontal: s(10),
+    paddingVertical: s(4),
     zIndex: 3,
   },
-  liveText: { color: '#fff', fontSize: 18, fontWeight: 'bold' },
-  cardFooter: { paddingHorizontal: 16, paddingVertical: 12 },
-  cardName: { color: COLORS.textMuted, fontSize: 24 },
+  liveText: { color: '#fff', fontSize: s(18), fontWeight: 'bold' },
+  cardFooter: { paddingHorizontal: s(16), paddingVertical: s(12) },
+  cardName: { color: COLORS.textMuted, fontSize: s(24) },
   cardNameFocused: { color: COLORS.text, fontWeight: 'bold' },
-  cardHint: { color: COLORS.accent, fontSize: 18, marginTop: 4 },
+  cardHint: { color: COLORS.accent, fontSize: s(18), marginTop: s(4) },
   favBadge: {
     position: 'absolute',
-    top: 10,
-    right: 10,
+    top: s(10),
+    right: s(10),
     backgroundColor: 'rgba(0,0,0,0.6)',
-    borderRadius: 20,
-    width: 40,
-    height: 40,
+    borderRadius: s(20),
+    width: s(40),
+    height: s(40),
     alignItems: 'center',
     justifyContent: 'center',
     zIndex: 3,
   },
-  favText: { color: '#FACC15', fontSize: 26 },
+  favText: { color: '#FACC15', fontSize: s(26) },
   ytLayer: { position: 'absolute', top: 0, left: 0, zIndex: 2, backgroundColor: '#000' },
   ytBadge: {
     position: 'absolute',
-    bottom: 10,
-    left: 10,
+    bottom: s(10),
+    left: s(10),
     backgroundColor: '#FF0000',
-    borderRadius: 6,
-    paddingHorizontal: 10,
-    paddingVertical: 4,
+    borderRadius: s(6),
+    paddingHorizontal: s(10),
+    paddingVertical: s(4),
     zIndex: 3,
   },
-  empty: { marginTop: 80, alignItems: 'center' },
-  emptyTitle: { color: COLORS.text, fontSize: 36, fontWeight: 'bold', marginBottom: 16 },
-  emptyText: { color: COLORS.textMuted, fontSize: 26, textAlign: 'center' },
+  empty: { marginTop: s(80), alignItems: 'center' },
+  emptyTitle: { color: COLORS.text, fontSize: s(36), fontWeight: 'bold', marginBottom: s(16) },
+  emptyText: { color: COLORS.textMuted, fontSize: s(26), textAlign: 'center' },
   toast: {
     position: 'absolute',
-    bottom: 50,
+    bottom: s(50),
     alignSelf: 'center',
     left: SIDEBAR_WIDTH,
     right: 0,
@@ -437,10 +438,10 @@ const styles = StyleSheet.create({
   toastText: {
     backgroundColor: COLORS.overlay,
     color: COLORS.text,
-    fontSize: 26,
-    paddingHorizontal: 32,
-    paddingVertical: 16,
-    borderRadius: 12,
+    fontSize: s(26),
+    paddingHorizontal: s(32),
+    paddingVertical: s(16),
+    borderRadius: s(12),
     overflow: 'hidden',
   },
 });

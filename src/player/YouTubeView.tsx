@@ -4,6 +4,7 @@ import { ActivityIndicator, StyleProp, StyleSheet, Text, View, ViewStyle } from 
 import { STREAM_START_TIMEOUT_MS } from '../config';
 import { COLORS } from '../theme';
 import { youtubePlayerUrl } from '../youtube';
+import { s } from '../scale';
 
 interface Props {
   channelId: string;
@@ -104,7 +105,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     backgroundColor: 'rgba(0,0,0,0.55)',
   },
-  text: { color: COLORS.text, fontSize: 28, marginTop: 16 },
-  error: { color: COLORS.error, fontSize: 28, textAlign: 'center', paddingHorizontal: 40 },
-  errorCompact: { fontSize: 22 },
+  text: { color: COLORS.text, fontSize: s(28), marginTop: s(16) },
+  error: { color: COLORS.error, fontSize: s(28), textAlign: 'center', paddingHorizontal: s(40) },
+  errorCompact: { fontSize: s(22) },
 });

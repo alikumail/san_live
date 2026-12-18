@@ -114,7 +114,10 @@ export class ShakaPlayer {
     });
 
     try {
-      await this.player.load(uri);
+      // Addresses like .../playlist.php don't say what they are: treat them as HLS
+      const path = uri.split('?')[0].toLowerCase();
+      const known = path.endsWith('.m3u8') || path.endsWith('.mpd');
+      await this.player.load(uri, null, known ? undefined : 'application/x-mpegurl');
     } catch (error) {
       onError(describeError(error));
     }

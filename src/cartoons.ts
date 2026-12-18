@@ -13,7 +13,45 @@ const CHANNELS: {
   url: string;
   logo: string;
   hlsSequenceMode?: boolean;
+  /** One of the top German kids channels: starts in Favorites. */
+  favorite?: boolean;
 }[] = [
+  // The best-known German kids channels that are live (they start in Favorites)
+  {
+    id: 'kika',
+    name: 'KiKA',
+    url: 'https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8',
+    logo: 'https://i.imgur.com/vZdNp5S.png',
+    favorite: true,
+  },
+  {
+    id: 'nickelodeon-de',
+    name: 'Nickelodeon (Deutschland)',
+    url: 'https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php',
+    logo: 'https://i.imgur.com/E84jnP8.png',
+    favorite: true,
+  },
+  {
+    id: 'spongebob-de',
+    name: 'SpongeBob Schwammkopf',
+    url: 'https://jmp2.uk/plu-5d00e8adaab96b5635b2a005.m3u8',
+    logo: 'https://images.pluto.tv/channels/5d00e8adaab96b5635b2a005/colorLogoPNG.png',
+    favorite: true,
+  },
+  {
+    id: 'nick-jr-club-de',
+    name: 'Nick Jr. Club',
+    url: 'https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8',
+    logo: 'https://images.pluto.tv/channels/67f3eb1c443f0671bc03ece8/colorLogoPNG_1748329104247.png',
+    favorite: true,
+  },
+  {
+    id: 'nickelodeon-classics-de',
+    name: 'Nickelodeon Classics',
+    url: 'https://jmp2.uk/plu-67f3eb800a1beb98767ca748.m3u8',
+    logo: 'https://images.pluto.tv/channels/67f3eb800a1beb98767ca748/colorLogoPNG_1749200817646.png',
+    favorite: true,
+  },
   {
     id: 'ric',
     name: 'RiC',
@@ -120,9 +158,10 @@ const CURATED: Channel[] = CHANNELS.map((c) => ({
   name: c.name,
   url: c.url,
   logo: c.logo,
-  categories: [CARTOONS_CATEGORY],
+  categories: c.favorite ? [CARTOONS_CATEGORY, 'Germany'] : [CARTOONS_CATEGORY],
   headers: {},
   hlsSequenceMode: c.hlsSequenceMode,
+  builtIn: c.favorite,
 }));
 
 interface KidsChannel {

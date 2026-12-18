@@ -1,6 +1,7 @@
 import { ReactNode, useState } from 'react';
 import { Pressable, StyleProp, StyleSheet, ViewStyle } from 'react-native';
 import { COLORS } from '../theme';
+import { s } from '../scale';
 
 interface Props {
   onPress: () => void;
@@ -48,8 +49,8 @@ export default function FocusableCard({
 const styles = StyleSheet.create({
   base: {
     backgroundColor: COLORS.surface,
-    borderRadius: 12,
-    borderWidth: 4,
+    borderRadius: s(12),
+    borderWidth: s(4),
     borderColor: 'transparent',
   },
   selected: {

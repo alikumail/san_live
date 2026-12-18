@@ -2,8 +2,9 @@ import { StyleSheet, Text, View } from 'react-native';
 import FocusableCard from '../components/FocusableCard';
 import { CARTOONS_OPTION, FAVORITES_OPTION, PLAYLISTS, PlaylistOption } from '../config';
 import { COLORS } from '../theme';
+import { s } from '../scale';
 
-const CARD_WIDTH = 440;
+const CARD_WIDTH = s(440);
 
 interface Props {
   /** Language to highlight first (the last one chosen). */
@@ -62,22 +63,22 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  brand: { color: COLORS.accent, fontSize: 88, fontWeight: 'bold' },
-  subtitle: { color: COLORS.textMuted, fontSize: 34, marginTop: 8, marginBottom: 50 },
+  brand: { color: COLORS.accent, fontSize: s(88), fontWeight: 'bold' },
+  subtitle: { color: COLORS.textMuted, fontSize: s(34), marginTop: s(8), marginBottom: s(50) },
   // 2 buttons per row; an odd last button is centred
   row: {
     flexDirection: 'row',
     flexWrap: 'wrap',
     justifyContent: 'center',
-    gap: 40,
-    width: CARD_WIDTH * 2 + 40,
+    gap: s(40),
+    width: CARD_WIDTH * 2 + s(40),
   },
-  card: { width: CARD_WIDTH, height: 200 },
+  card: { width: CARD_WIDTH, height: s(200) },
   cardInner: { flex: 1, alignItems: 'center', justifyContent: 'center' },
-  native: { color: COLORS.textMuted, fontSize: 64, marginBottom: 12 },
+  native: { color: COLORS.textMuted, fontSize: s(64), marginBottom: s(12) },
   nativeFocused: { color: COLORS.text },
   star: { color: '#FACC15' },
-  name: { color: COLORS.textMuted, fontSize: 36 },
+  name: { color: COLORS.textMuted, fontSize: s(36) },
   nameFocused: { color: COLORS.accent, fontWeight: 'bold' },
-  hint: { color: COLORS.textMuted, fontSize: 24, marginTop: 50 },
+  hint: { color: COLORS.textMuted, fontSize: s(24), marginTop: s(50) },
 });

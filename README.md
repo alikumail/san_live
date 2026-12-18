@@ -81,3 +81,9 @@ Use the arrow keys and Enter as the remote.
 ## Adding or changing languages
 Edit `PLAYLISTS` in `src/config.ts`, then rebuild.
 # san_live
+
+## Refreshing the Cartoons channels
+The Cartoons block holds a few hand-picked channels (`src/cartoons.ts`) plus
+about 300 live kids channels from iptv-org (`src/data/kidsChannels.json`).
+To refresh that list with the channels that are live today, run
+`python3 scripts/update-cartoons.py`, then rebuild the app.

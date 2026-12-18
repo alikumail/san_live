@@ -22,13 +22,6 @@ const CHANNELS: {
     categories: [INTERNATIONAL_CATEGORY, 'News'],
   },
   {
-    id: 'bbc-news',
-    name: 'BBC News',
-    url: 'https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/pc_hd_abr_v2.mpd',
-    logo: 'https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png',
-    categories: [INTERNATIONAL_CATEGORY, 'News'],
-  },
-  {
     id: 'das-erste',
     name: 'Das Erste (ARD, German)',
     url: 'https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8',

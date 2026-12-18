@@ -14,6 +14,7 @@ import ChannelListScreen from './screens/ChannelListScreen';
 import LanguageScreen from './screens/LanguageScreen';
 import PlayerScreen from './screens/PlayerScreen';
 import { COLORS } from './theme';
+import { s } from './scale';
 
 type PlayingState = { list: Channel[]; index: number; category: string };
 
@@ -180,11 +181,11 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: COLORS.background,
-    padding: 80,
+    padding: s(80),
   },
-  brand: { color: COLORS.accent, fontSize: 72, fontWeight: 'bold', marginBottom: 40 },
-  title: { color: COLORS.text, fontSize: 44, fontWeight: 'bold', marginBottom: 20 },
-  message: { color: COLORS.textMuted, fontSize: 28, marginTop: 16, textAlign: 'center' },
-  button: { marginTop: 48, paddingHorizontal: 48, paddingVertical: 18 },
-  buttonText: { color: COLORS.text, fontSize: 30, fontWeight: 'bold' },
+  brand: { color: COLORS.accent, fontSize: s(72), fontWeight: 'bold', marginBottom: s(40) },
+  title: { color: COLORS.text, fontSize: s(44), fontWeight: 'bold', marginBottom: s(20) },
+  message: { color: COLORS.textMuted, fontSize: s(28), marginTop: s(16), textAlign: 'center' },
+  button: { marginTop: s(48), paddingHorizontal: s(48), paddingVertical: s(18) },
+  buttonText: { color: COLORS.text, fontSize: s(30), fontWeight: 'bold' },
 });
