@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>LearnGerman pronunciation</title>
+</head>
+<body style="margin:0;background:#000">
+  <script>
+    /*
+     * Plays the German pronunciation of a flashcard for the LearnGerman Fire TV app.
+     * The app calls window.lg.say('<file name>', '<German text>').
+     * It plays audio/<file name>.m4a (recorded with scripts/make_audio.py);
+     * if that file is missing it falls back to the device's German speech voice.
+     */
+    var current = null;
+
+    function send(msg) {
+      if (window.ReactNativeWebView) { window.ReactNativeWebView.postMessage(JSON.stringify(msg)); }
+    }
+
+    function speakWithVoice(text) {
+      if (!window.speechSynthesis) { send({ type: 'error', message: 'No sound for this word' }); return; }
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = 'de-DE';
+      u.rate = 0.85;
+      var voices = speechSynthesis.getVoices();
+      for (var i = 0; i < voices.length; i++) {
+        if (voices[i].lang && voices[i].lang.indexOf('de') === 0) { u.voice = voices[i]; break; }
+      }
+      speechSynthesis.cancel();
+      speechSynthesis.speak(u);
+    }
+
+    window.lg = {
+      say: function (file, text) {
+        if (current) { current.pause(); }
+        current = new Audio('audio/' + encodeURIComponent(file) + '.m4a');
+        current.onerror = function () { speakWithVoice(text); };
+        var p = current.play();
+        if (p && p.catch) { p.catch(function () { speakWithVoice(text); }); }
+      }
+    };
+    send({ type: 'ready' });
+  </script>
+</body>
+</html>
