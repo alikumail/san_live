@@ -9,13 +9,19 @@ const STORAGE_KEY = 'sanlive.favorites.v1';
  * Matches "Geo" as a word in the name, but not iptv-org's "[Geo-blocked]" label.
  */
 export function isDefaultFavorite(channel: Channel): boolean {
-  // The built-in YouTube Live news channels start in Favorites
-  if (channel.youtubeChannelId) {
+  // The built-in YouTube Live news and international channels start in Favorites
+  if (channel.youtubeChannelId || channel.builtIn) {
     return true;
   }
   const name = channel.name.replace(/\[[^\]]*\]/g, ' ');
-  return /\bgeo\b/i.test(name);
+  return /\bgeo\b/i.test(name) && !isRemovedDefault(channel);
 }
+
+/** Channels that were default favorites before and are now taken out (once; the user can add them back). */
+function isRemovedDefault(channel: Channel): boolean {
+  return /harpal\s*geo/i.test(channel.name);
+}
+const REMOVED_MARK = 'removed:';
 
 interface Stored {
   favorites: string[];
@@ -51,6 +57,13 @@ class FavoritesStore {
 
     let changed = false;
     for (const ch of channels) {
+      // Take out former default favorites, once
+      if (isRemovedDefault(ch) && !this.defaultsApplied.has(REMOVED_MARK + ch.key)) {
+        this.defaultsApplied.add(REMOVED_MARK + ch.key);
+        this.defaultsApplied.add(ch.key);
+        this.favorites.delete(ch.key);
+        changed = true;
+      }
       if (isDefaultFavorite(ch) && !this.defaultsApplied.has(ch.key)) {
         this.defaultsApplied.add(ch.key);
         this.favorites.add(ch.key);

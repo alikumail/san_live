@@ -1,6 +1,6 @@
 import { StyleSheet, Text, View } from 'react-native';
 import FocusableCard from '../components/FocusableCard';
-import { FAVORITES_OPTION, PLAYLISTS, PlaylistOption } from '../config';
+import { CARTOONS_OPTION, FAVORITES_OPTION, PLAYLISTS, PlaylistOption } from '../config';
 import { COLORS } from '../theme';
 
 const CARD_WIDTH = 440;
@@ -13,7 +13,7 @@ interface Props {
 
 /** Start screen: choose which language's channels to watch. */
 // Favorites first, then the languages: shown 2 per row
-const OPTIONS: PlaylistOption[] = [FAVORITES_OPTION, ...PLAYLISTS];
+const OPTIONS: PlaylistOption[] = [FAVORITES_OPTION, ...PLAYLISTS, CARTOONS_OPTION];
 
 export default function LanguageScreen({ initialId, onSelect }: Props) {
   const focusIndex = Math.max(
@@ -24,7 +24,7 @@ export default function LanguageScreen({ initialId, onSelect }: Props) {
   return (
     <View style={styles.container}>
       <Text style={styles.brand}>SanLive</Text>
-      <Text style={styles.subtitle}>Choose a language or your favorites</Text>
+      <Text style={styles.subtitle}>Choose your favorites, a language or cartoons</Text>
 
       <View style={styles.row}>
         {OPTIONS.map((p, i) => (

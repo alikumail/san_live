@@ -2,11 +2,13 @@ import { BackHandler } from '@amazon-devices/react-native-kepler';
 import { useCallback, useEffect, useState } from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 import FocusableCard from './components/FocusableCard';
-import { FAVORITES_OPTION, PLAYLISTS, PlaylistOption } from './config';
+import { CARTOONS } from './cartoons';
+import { CARTOONS_OPTION, FAVORITES_OPTION, PLAYLISTS, PlaylistOption } from './config';
 import { favorites } from './favorites';
 import { Channel, FAVORITES_CATEGORY, loadPlaylist } from './m3u';
 import { prefetchPlaylists } from './playlistCache';
 import { livePlayer } from './player/LivePlayer';
+import { INTERNATIONAL } from './international';
 import { YOUTUBE_NEWS } from './youtube';
 import ChannelListScreen from './screens/ChannelListScreen';
 import LanguageScreen from './screens/LanguageScreen';
@@ -36,7 +38,7 @@ export default function App() {
     const task =
       p.id === FAVORITES_OPTION.id
         ? loadAllFavorites()
-        : loadLanguage(p).then(async (list) => {
+        : (p.id === CARTOONS_OPTION.id ? Promise.resolve(CARTOONS) : loadLanguage(p)).then(async (list) => {
             // Load saved favorites (and default Geo favorites) before showing the list
             await favorites.init(list);
             return list;
@@ -144,10 +146,10 @@ export default function App() {
   );
 }
 
-/** A language's channels. Urdu also gets the YouTube Live Pakistani news channels, first. */
+/** A language's channels. Urdu also gets the YouTube Live Pakistani news and international channels, first. */
 async function loadLanguage(p: PlaylistOption): Promise<Channel[]> {
   const list = await loadPlaylist(p.url);
-  return p.id === 'urd' ? [...YOUTUBE_NEWS, ...list] : list;
+  return p.id === 'urd' ? [...YOUTUBE_NEWS, ...INTERNATIONAL, ...list] : list;
 }
 
 /**
@@ -157,7 +159,7 @@ async function loadLanguage(p: PlaylistOption): Promise<Channel[]> {
 async function loadAllFavorites(): Promise<Channel[]> {
   const results = await Promise.allSettled(PLAYLISTS.map(loadLanguage));
   // YouTube Live news first, so they lead the Favorites grid
-  const all = [...YOUTUBE_NEWS, ...results.flatMap((r) => (r.status === 'fulfilled' ? r.value : []))];
+  const all = [...YOUTUBE_NEWS, ...INTERNATIONAL, ...CARTOONS, ...results.flatMap((r) => (r.status === 'fulfilled' ? r.value : []))];
   if (all.length === 0) {
     throw new Error('Could not download the channel lists');
   }

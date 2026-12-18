@@ -1,0 +1,2166 @@
+[
+ {
+  "name": "Cartoon Network (Pakistan)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+  "country": "Pakistan",
+  "headers": {},
+  "url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8"
+ },
+ {
+  "name": "Minimax (Pakistan)",
+  "logo": "https://i.imgur.com/TJvf8vd.png",
+  "country": "Pakistan",
+  "headers": {},
+  "url": "https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8"
+ },
+ {
+  "name": "Epic Kids Digital",
+  "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GUBBARE/images/LOGO_HD/image.png",
+  "country": "India",
+  "headers": {},
+  "url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8"
+ },
+ {
+  "name": "Green Gold TV",
+  "logo": "https://i.ibb.co/TDPsPVkT/Greengoldtv.png",
+  "country": "India",
+  "headers": {},
+  "url": "https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8"
+ },
+ {
+  "name": "The Jungle Book",
+  "logo": "https://pash.ink/storage/uploads/JungleBook_Logo.png",
+  "country": "India",
+  "headers": {},
+  "url": "https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8"
+ },
+ {
+  "name": "Unique TV",
+  "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png",
+  "country": "India",
+  "headers": {
+   "User-Agent": "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+  },
+  "url": "https://fta.ektv.in/live/688/master.m3u8"
+ },
+ {
+  "name": "ZB Cartoon",
+  "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zbcatun.png",
+  "country": "India",
+  "headers": {},
+  "url": "https://server.zillarbarta.com/zbcatun/video.m3u8"
+ },
+ {
+  "name": "90's Kids",
+  "logo": "https://images.pluto.tv/channels/6452c814939a590008567a3b/colorLogoPNG_1731836283044.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8"
+ },
+ {
+  "name": "90s Kids TV 2",
+  "logo": "https://images.pluto.tv/channels/6452c77ed3fdde00080eb3a8/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8"
+ },
+ {
+  "name": "Avatar: A lenda de Aang",
+  "logo": "https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8"
+ },
+ {
+  "name": "Avatar: La Leyenda de Aang",
+  "logo": "https://images.pluto.tv/channels/6759ee82bd523200083b4f0f/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8"
+ },
+ {
+  "name": "Baby Shark TV",
+  "logo": "https://i.imgur.com/SbBKr8L.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8"
+ },
+ {
+  "name": "BabyFirst",
+  "logo": "https://i.imgur.com/WxLHBwu.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
+ },
+ {
+  "name": "BabyFirst Spanish",
+  "logo": "https://i.imgur.com/WxLHBwu.png",
+  "country": "USA",
+  "headers": {},
+  "url": "http://168.196.127.137:6001/play/a06j/index.m3u8"
+ },
+ {
+  "name": "Bob Esponja Calca Quadrada",
+  "logo": "https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8"
+ },
+ {
+  "name": "Bob Esponja Pantalones Cuadrados",
+  "logo": "https://images.pluto.tv/channels/6254598f5083f800076d8563/colorLogoPNG_1781042617821.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8"
+ },
+ {
+  "name": "Bob l'eponge",
+  "logo": "https://images.pluto.tv/channels/66588931a3865300085ca800/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-66588931a3865300085ca800.m3u8"
+ },
+ {
+  "name": "Boomerang (United States)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
+  "country": "USA",
+  "headers": {},
+  "url": "http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8"
+ },
+ {
+  "name": "Botflix Kids",
+  "logo": "https://botflixkids.com/assets/img/bk-badge-160.webp",
+  "country": "USA",
+  "headers": {},
+  "url": "https://hls.botflix.tv/kids/index.m3u8"
+ },
+ {
+  "name": "Brat TV",
+  "logo": "https://i.imgur.com/Kkcp9Bk.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04072b68-dc6a-4d5e-98af-f356ba8d5063/playlist.m3u8"
+ },
+ {
+  "name": "Camp Spoopy",
+  "logo": "https://img2.static-ottera.com/prod/tg/linear_channel/logo/640x360/camp-spoopy-2021_1920-x-1080_option-5.jpg",
+  "country": "USA",
+  "headers": {},
+  "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=269"
+ },
+ {
+  "name": "Cartoon Cartoons",
+  "logo": "https://cartooncartoons.thatsoretro.com/logo",
+  "country": "USA",
+  "headers": {},
+  "url": "https://cartooncartoons.thatsoretro.com/hls/stream.m3u8"
+ },
+ {
+  "name": "Cartoon Network Latin America South Atlantic",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+  "country": "USA",
+  "headers": {},
+  "url": "http://158.172.217.18:8000/play/a03a/index.m3u8"
+ },
+ {
+  "name": "Cartoon Network Latin America South Pacific",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+  "country": "USA",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36"
+  },
+  "url": "https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8"
+ },
+ {
+  "name": "Christian Youth Channel CYC",
+  "logo": "https://i.imgur.com/61eV77C.png",
+  "country": "USA",
+  "headers": {},
+  "url": "http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8"
+ },
+ {
+  "name": "Detective Conan",
+  "logo": "https://images.pluto.tv/channels/629a066860ef810008267b70/solidLogoPNG.png?w=512",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-629a066860ef810008267b70.m3u8"
+ },
+ {
+  "name": "Detective Conan France",
+  "logo": "https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8"
+ },
+ {
+  "name": "Discovery Kids Latin America",
+  "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+  "country": "USA",
+  "headers": {},
+  "url": "http://181.224.200.5:2277/play/a00o/index.m3u8"
+ },
+ {
+  "name": "Discovery Kids Latin America Chile",
+  "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+  "country": "USA",
+  "headers": {},
+  "url": "http://38.224.231.176:8000/play/a01j/index.m3u8"
+ },
+ {
+  "name": "Discovery Kids Latin America Colombia",
+  "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+  "country": "USA",
+  "headers": {},
+  "url": "http://38.134.250.110:8000/play/a003/index.m3u8"
+ },
+ {
+  "name": "Dora TV",
+  "logo": "https://i.imgur.com/zJuSbmU.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8"
+ },
+ {
+  "name": "Forever Kids",
+  "logo": "https://i.imgur.com/deeQqYZ.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8"
+ },
+ {
+  "name": "Garfield and Friends",
+  "logo": "https://i.imgur.com/evzfe9C.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-677f927554f43dad4b3258aa.m3u8"
+ },
+ {
+  "name": "HappyKids",
+  "logo": "https://i.imgur.com/cPrUCFw.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://dil9xdvretp0f.cloudfront.net/index.m3u8"
+ },
+ {
+  "name": "Hey Arnold!",
+  "logo": "https://images.pluto.tv/channels/66c79221b1a34600087e264d/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-66c79221b1a34600087e264d.m3u8"
+ },
+ {
+  "name": "Inazuma Eleven",
+  "logo": "https://i.imgur.com/pLv0T3D.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-632c6df43d2bc5000751f621.m3u8"
+ },
+ {
+  "name": "Kartoon Channel!",
+  "logo": "https://i.imgur.com/1luzP3T.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8"
+ },
+ {
+  "name": "Kids Movie Club",
+  "logo": "https://i.imgur.com/avFk0Tt.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8"
+ },
+ {
+  "name": "KidsFlix",
+  "logo": "https://i.imgur.com/4Pn0ADQ.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50"
+ },
+ {
+  "name": "Lego Channel",
+  "logo": "https://i.imgur.com/xePwW13.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://dltiqboxjw21d.cloudfront.net/index.m3u8"
+ },
+ {
+  "name": "LEGO Kids TV",
+  "logo": "https://i.imgur.com/tMfEsVr.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-60fb01a24795a6000762fe83.m3u8"
+ },
+ {
+  "name": "Little Stars Universe",
+  "logo": "https://i.imgur.com/RasrA0s.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-51c75f7bb6f26ba1cd00002f.m3u8"
+ },
+ {
+  "name": "MBC 3 USA",
+  "logo": "https://i.imgur.com/PVt8OPN.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8"
+ },
+ {
+  "name": "MeTV Toons",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/MeTV_Toons.png/250px-MeTV_Toons.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8"
+ },
+ {
+  "name": "Nick Jr. Club (United States) BR",
+  "logo": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8"
+ },
+ {
+  "name": "Nick Jr. Club (United States) LatAm",
+  "logo": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5ddd7cb2cbb9010009b4fe32.m3u8"
+ },
+ {
+  "name": "Nick Jr. Latin America",
+  "logo": "https://i.imgur.com/KT4tdQs.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://streaming.onnethn.com/NICK_JR/playlist.m3u8"
+ },
+ {
+  "name": "Nick Jr. Pluto TV",
+  "logo": "https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8"
+ },
+ {
+  "name": "Nick Jr. Pluto TV CA",
+  "logo": "https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-62bdb75c3afd1200079146a6.m3u8"
+ },
+ {
+  "name": "Nickelodeon Clasico",
+  "logo": "https://images.pluto.tv/channels/5ddd7c348520b40009c347e2/colorLogoPNG_1750157294622.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8"
+ },
+ {
+  "name": "Nickelodeon Classico",
+  "logo": "https://images.pluto.tv/channels/5f12151794c1800007a8ae63/colorLogoPNG_1750157164414.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8"
+ },
+ {
+  "name": "Nickelodeon en espanol",
+  "logo": "https://images.pluto.tv/channels/5d8d08395f39465da6fb3ec4/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8"
+ },
+ {
+  "name": "Nickelodeon Latin America",
+  "logo": "https://i.imgur.com/E84jnP8.png",
+  "country": "USA",
+  "headers": {},
+  "url": "http://181.78.79.131:8000/play/a0qm"
+ },
+ {
+  "name": "Nickelodeon Pluto TV",
+  "logo": "https://images.pluto.tv/channels/5ca673e0d0bd6c2689c94ce3/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8"
+ },
+ {
+  "name": "Nickelodeon Teen",
+  "logo": "https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8"
+ },
+ {
+  "name": "Nickelodeon Teen LatAm",
+  "logo": "https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5fab09a8749b1a00077d35d2.m3u8"
+ },
+ {
+  "name": "Nickelodeon Toons",
+  "logo": "https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8"
+ },
+ {
+  "name": "Nickelodeon Toons LatAm",
+  "logo": "https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8"
+ },
+ {
+  "name": "Nicktoons (United States) CA",
+  "logo": "https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoPNG_1751457678592.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8"
+ },
+ {
+  "name": "Ninja Kidz TV",
+  "logo": "https://i.imgur.com/7EngqUi.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8"
+ },
+ {
+  "name": "O Reino Infantil",
+  "logo": "https://i.imgur.com/qoVxc13.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8"
+ },
+ {
+  "name": "Oggy e as Baratas Tontas",
+  "logo": "https://images.pluto.tv/channels/63221bafdc6e110007b50270/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-63221bafdc6e110007b50270.m3u8"
+ },
+ {
+  "name": "PBS Kids",
+  "logo": "https://i.imgur.com/fg8c9WK.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8"
+ },
+ {
+  "name": "PBS Kids Alaska",
+  "logo": "https://i.imgur.com/ambc9le.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8"
+ },
+ {
+  "name": "PBS Kids Hawaii",
+  "logo": "https://i.imgur.com/ambc9le.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8"
+ },
+ {
+  "name": "PBS Kids Mountain",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg",
+  "country": "USA",
+  "headers": {},
+  "url": "https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8"
+ },
+ {
+  "name": "PBS Kids Pacific",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg",
+  "country": "USA",
+  "headers": {},
+  "url": "https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8"
+ },
+ {
+  "name": "Peppa Pig",
+  "logo": "https://images.pluto.tv/channels/5d14fb6c84dd37df3b4290c5/colorLogoPNG_1730733871298.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5d14fb6c84dd37df3b4290c5.m3u8"
+ },
+ {
+  "name": "Pluto TV Junior",
+  "logo": "https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8"
+ },
+ {
+  "name": "Pluto TV Junior LatAm",
+  "logo": "https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5dcde2ac4bc6c500094ab45b.m3u8"
+ },
+ {
+  "name": "Pluto TV Kids",
+  "logo": "https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8"
+ },
+ {
+  "name": "Pluto TV Kids Club",
+  "logo": "https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8"
+ },
+ {
+  "name": "Pluto TV Kids LatAm",
+  "logo": "https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8"
+ },
+ {
+  "name": "Pluto TV Retro Kid",
+  "logo": "https://images.pluto.tv/channels/6408b41b83f58900081d91ad/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-6408b41b83f58900081d91ad.m3u8"
+ },
+ {
+  "name": "Rugrats",
+  "logo": "https://images.pluto.tv/channels/5ea7215005d66d0007e8128a/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5ea7215005d66d0007e8128a.m3u8"
+ },
+ {
+  "name": "Ryan and Friends",
+  "logo": "https://i.imgur.com/jcIprmt.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8"
+ },
+ {
+  "name": "Skwad Play",
+  "logo": "https://i.imgur.com/cP56PrG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71"
+ },
+ {
+  "name": "Smurf TV",
+  "logo": "https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg",
+  "country": "USA",
+  "headers": {},
+  "url": "https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8"
+ },
+ {
+  "name": "SpongeBob SquarePants",
+  "logo": "https://images.pluto.tv/channels/63f87d057533d80008ab9549/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-63f87d057533d80008ab9549.m3u8"
+ },
+ {
+  "name": "Starz Kids & Family",
+  "logo": "https://i.imgur.com/eE9FzEP.png",
+  "country": "USA",
+  "headers": {},
+  "url": "http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8"
+ },
+ {
+  "name": "Super Simple Songs",
+  "logo": "https://i.imgur.com/3k4F7O9.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8"
+ },
+ {
+  "name": "Super! iCarly",
+  "logo": "https://i.imgur.com/IWcQfF2.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-609401db8cf51c00084b592e.m3u8"
+ },
+ {
+  "name": "Super! Pop",
+  "logo": "https://i.imgur.com/2FfREQE.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-6093f7b5bb49b90007cecaad.m3u8"
+ },
+ {
+  "name": "Super! SpongeBob",
+  "logo": "https://i.imgur.com/65wxNn4.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-6093f9281db477000759fce0.m3u8"
+ },
+ {
+  "name": "TG Junior",
+  "logo": "https://i.imgur.com/aqane40.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8"
+ },
+ {
+  "name": "Tooncast",
+  "logo": "https://i.imgur.com/3yXRbQy.png",
+  "country": "USA",
+  "headers": {},
+  "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8"
+ },
+ {
+  "name": "Tooncast Brazil",
+  "logo": "https://i.imgur.com/3yXRbQy.png",
+  "country": "USA",
+  "headers": {},
+  "url": "http://170.83.16.50/TOONCAST/index.m3u8"
+ },
+ {
+  "name": "Tortues Ninja TV",
+  "logo": "https://images.pluto.tv/channels/62e9566e27ce19000732ec85/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-62e9566e27ce19000732ec85.m3u8"
+ },
+ {
+  "name": "Totally Turtles",
+  "logo": "https://images.pluto.tv/channels/62e95265c9fd030007268fb9/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8"
+ },
+ {
+  "name": "Totally Turtles CA",
+  "logo": "https://images.pluto.tv/channels/62e95265c9fd030007268fb9/colorLogoPNG.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-62e95265c9fd030007268fb9.m3u8"
+ },
+ {
+  "name": "Turma da Monica",
+  "logo": "https://i.imgur.com/nrvPPrW.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8"
+ },
+ {
+  "name": "Watch it KID!",
+  "logo": "https://i.imgur.com/YNx0j1b.png",
+  "country": "USA",
+  "headers": {},
+  "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245"
+ },
+ {
+  "name": "BabyTV MENA",
+  "logo": "https://i.imgur.com/4BDJ5FT.png",
+  "country": "UK",
+  "headers": {},
+  "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8"
+ },
+ {
+  "name": "Boomerang (United Kingdom)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
+  "country": "UK",
+  "headers": {},
+  "url": "http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8"
+ },
+ {
+  "name": "Cartoon Network (United Kingdom)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+  "country": "UK",
+  "headers": {},
+  "url": "http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8"
+ },
+ {
+  "name": "Cartoon Network CEE Bulgary",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+  "country": "UK",
+  "headers": {},
+  "url": "http://213.91.179.28:8000/play/a08g"
+ },
+ {
+  "name": "Cartoon Network CEE Czech Republic",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+  "country": "UK",
+  "headers": {},
+  "url": "http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8"
+ },
+ {
+  "name": "Cartoon Network CEE Ukraine",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+  "country": "UK",
+  "headers": {},
+  "url": "http://45.132.87.69:8080/cartoon_network/index.m3u8"
+ },
+ {
+  "name": "Cartoon Network MENA",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+  "country": "UK",
+  "headers": {},
+  "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8"
+ },
+ {
+  "name": "Cartoonito (United Kingdom)",
+  "logo": "https://i.imgur.com/B29D2s1.png",
+  "country": "UK",
+  "headers": {},
+  "url": "http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8"
+ },
+ {
+  "name": "Cartoonito CEE Bulgary",
+  "logo": "https://i.imgur.com/9MrzLb1.png",
+  "country": "UK",
+  "headers": {},
+  "url": "http://213.91.179.28:8000/play/a0c7"
+ },
+ {
+  "name": "Cartoonito CEE Czechia",
+  "logo": "https://i.imgur.com/9MrzLb1.png",
+  "country": "UK",
+  "headers": {},
+  "url": "http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8"
+ },
+ {
+  "name": "Cartoonito CEE Romania",
+  "logo": "https://i.imgur.com/9MrzLb1.png",
+  "country": "UK",
+  "headers": {},
+  "url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/bomer/usergenrx2c86jey.m3u8"
+ },
+ {
+  "name": "Cartoonito MENA",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+  "country": "UK",
+  "headers": {},
+  "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8"
+ },
+ {
+  "name": "CBeebies Asia Vietnam",
+  "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/960px-CBeebies.svg.png",
+  "country": "UK",
+  "headers": {},
+  "url": "http://antm.dynu.net:14285/rtp/232.84.3.200:11122"
+ },
+ {
+  "name": "Disney Channel EMEA",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+  "country": "UK",
+  "headers": {},
+  "url": "http://5.57.74.130/Disney/index.m3u8"
+ },
+ {
+  "name": "Moonbug Kids",
+  "logo": "https://i.imgur.com/vZHtxQb.png",
+  "country": "UK",
+  "headers": {},
+  "url": "https://moonbug-rokuus.amagi.tv/playlist.m3u8"
+ },
+ {
+  "name": "Mr Bean Animated ES",
+  "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
+  "country": "UK",
+  "headers": {},
+  "url": "https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8"
+ },
+ {
+  "name": "Mr Bean Animated FR",
+  "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
+  "country": "UK",
+  "headers": {},
+  "url": "https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8"
+ },
+ {
+  "name": "Mr Bean Animated IT",
+  "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
+  "country": "UK",
+  "headers": {},
+  "url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8"
+ },
+ {
+  "name": "Nickelodeon (United Kingdom)",
+  "logo": "https://i.imgur.com/E84jnP8.png",
+  "country": "UK",
+  "headers": {},
+  "url": "http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8"
+ },
+ {
+  "name": "Nickelodeon Global",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png",
+  "country": "UK",
+  "headers": {},
+  "url": "http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8"
+ },
+ {
+  "name": "Sky Kids",
+  "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png",
+  "country": "UK",
+  "headers": {},
+  "url": "http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8"
+ },
+ {
+  "name": "Teletubbies",
+  "logo": "https://i.imgur.com/J9iWjWL.png",
+  "country": "UK",
+  "headers": {},
+  "url": "https://dv8lsrd8fecw9.cloudfront.net/master.m3u8"
+ },
+ {
+  "name": "Disney Channel Latin America Center",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+  "country": "Argentina",
+  "headers": {},
+  "url": "http://181.78.8.199:8000/play/a0dn/index.m3u8"
+ },
+ {
+  "name": "Disney Channel Latin America Mexico",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+  "country": "Argentina",
+  "headers": {},
+  "url": "http://45.166.93.156:9999/play/a0f3/index.m3u8"
+ },
+ {
+  "name": "Disney Channel Latin America North",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+  "country": "Argentina",
+  "headers": {},
+  "url": "http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8"
+ },
+ {
+  "name": "Disney Jr. Latin America",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+  "country": "Argentina",
+  "headers": {},
+  "url": "http://190.14.10.19:16000/play/a02d/index.m3u8"
+ },
+ {
+  "name": "Disney Jr. Latin America North HD",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+  "country": "Argentina",
+  "headers": {},
+  "url": "http://181.78.14.26:4000/play/a073/index.m3u8"
+ },
+ {
+  "name": "Plim Plim",
+  "logo": "https://i.imgur.com/MYc8srh.png",
+  "country": "Argentina",
+  "headers": {},
+  "url": "http://45.70.168.162:1503/play/a02a/index.m3u8"
+ },
+ {
+  "name": "Xtrema Cartoons",
+  "logo": "https://i.imgur.com/X2d8y4e.png",
+  "country": "Argentina",
+  "headers": {
+   "Referer": "https://xtrematv.com/?p=1390"
+  },
+  "url": "https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8"
+ },
+ {
+  "name": "ABC Entertains",
+  "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png",
+  "country": "Australia",
+  "headers": {},
+  "url": "https://c.mjh.nz/abc-me.m3u8"
+ },
+ {
+  "name": "ABC Kids",
+  "logo": "https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512",
+  "country": "Australia",
+  "headers": {},
+  "url": "https://c.mjh.nz/abc-kids.m3u8"
+ },
+ {
+  "name": "Nick Jr Club",
+  "logo": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png",
+  "country": "Australia",
+  "headers": {
+   "User-Agent": "otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56"
+  },
+  "url": "https://i.mjh.nz/.r/10-nick-jr.m3u8"
+ },
+ {
+  "name": "NickToons",
+  "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png",
+  "country": "Australia",
+  "headers": {
+   "User-Agent": "otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56"
+  },
+  "url": "https://i.mjh.nz/.r/10-nicktoons.m3u8"
+ },
+ {
+  "name": "NickToons 90s",
+  "logo": "https://images.pluto.tv/channels/64805525536e0c0008a19ca8/colorLogoPNG.png",
+  "country": "Australia",
+  "headers": {
+   "User-Agent": "otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56"
+  },
+  "url": "https://i.mjh.nz/.r/10-nicktoons-90s.m3u8"
+ },
+ {
+  "name": "Disney Channel (Belgium)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+  "country": "BE",
+  "headers": {},
+  "url": "http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass"
+ },
+ {
+  "name": "JapanimTV",
+  "logo": "https://static-cdn.jtvnw.net/jtv_user_pictures/6b97e19f-4243-4d48-b794-ff8cf54d795f-profile_image-300x300.png",
+  "country": "BE",
+  "headers": {},
+  "url": "https://foxkidstv.be:3369/stream/play.m3u8"
+ },
+ {
+  "name": "Nickelodeon Flanders",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png",
+  "country": "BE",
+  "headers": {},
+  "url": "http://93.92.17.139:9981/stream/channelid/788918401?profile=pass"
+ },
+ {
+  "name": "Disney Channel (Bulgaria)",
+  "logo": "https://i.imgur.com/UxrAiAe.png",
+  "country": "BG",
+  "headers": {},
+  "url": "http://87.120.179.187:8000/play/a010"
+ },
+ {
+  "name": "Nickelodeon (Bulgaria)",
+  "logo": "https://i.imgur.com/E84jnP8.png",
+  "country": "BG",
+  "headers": {},
+  "url": "http://87.120.179.187:8000/play/a00x"
+ },
+ {
+  "name": "RING",
+  "logo": "",
+  "country": "BG",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
+  },
+  "url": "http://213.91.179.28:8000/play/a06e"
+ },
+ {
+  "name": "Super Toons",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/0/02/SuperToons.png",
+  "country": "BG",
+  "headers": {},
+  "url": "https://d3bxvshzgfq6in.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8a0c583l9gryw/feed/samsung/streams/SUPERTOONS_EN/master.m3u8?token=737aa2c3f17862a448f403cd2ac2b5ef1a0c413e1cf080a13a19cea99119221f"
+ },
+ {
+  "name": "Benin TV Junior",
+  "logo": "https://i.imgur.com/bWxjtuJ.png",
+  "country": "BJ",
+  "headers": {},
+  "url": "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8"
+ },
+ {
+  "name": "DumDum",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg",
+  "country": "Brazil",
+  "headers": {},
+  "url": "http://186.219.52.187/zoomoo/index.m3u8"
+ },
+ {
+  "name": "Nickelodeon (Brazil)",
+  "logo": "https://i.imgur.com/E84jnP8.png",
+  "country": "Brazil",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+  },
+  "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8"
+ },
+ {
+  "name": "NickOnline Bob Esponja",
+  "logo": "https://x1colegal.com/nickonlinebobesponja.png",
+  "country": "Brazil",
+  "headers": {},
+  "url": "https://bob.x1co.com.br/hls/stream.m3u8"
+ },
+ {
+  "name": "NickOnline HD",
+  "logo": "https://x1colegal.com/logo.png",
+  "country": "Brazil",
+  "headers": {},
+  "url": "https://x1colegal.com/hls/stream.m3u8"
+ },
+ {
+  "name": "Tooncast Brasil",
+  "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
+  "country": "Brazil",
+  "headers": {},
+  "url": "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8"
+ },
+ {
+  "name": "Memorias TV Toons",
+  "logo": "https://i.imgur.com/2fiiNCz.png",
+  "country": "CO",
+  "headers": {},
+  "url": "http://190.60.41.52:25000/play/a054/index.m3u8"
+ },
+ {
+  "name": "Extrema Kids TV",
+  "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3027-294x165-FFFFFF.jpg",
+  "country": "CR",
+  "headers": {},
+  "url": "https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8"
+ },
+ {
+  "name": "Sat 7 Kids",
+  "logo": "https://i.imgur.com/M0ik0i2.png",
+  "country": "CY",
+  "headers": {},
+  "url": "https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8"
+ },
+ {
+  "name": "CT Decko",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/%C4%8CT-D_logo.svg/960px-%C4%8CT-D_logo.svg.png",
+  "country": "CZ",
+  "headers": {},
+  "url": "http://88.212.15.50/live/ct_art_avc_25p/playlist.m3u8"
+ },
+ {
+  "name": "Disney Channel (Czech Republic)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+  "country": "CZ",
+  "headers": {},
+  "url": "http://88.212.15.50/live/test_disney/playlist.m3u8"
+ },
+ {
+  "name": "Disney Junior (Czech Republic)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+  "country": "CZ",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "url": "http://88.212.15.50/live/test_disney_junior/playlist.m3u8"
+ },
+ {
+  "name": "Minimax CEE",
+  "logo": "https://i.imgur.com/WWOlm1x.png",
+  "country": "CZ",
+  "headers": {},
+  "url": "http://88.212.15.50/live/test_minimax/playlist.m3u8"
+ },
+ {
+  "name": "Nick Jr. (Czech Republic)",
+  "logo": "https://i.imgur.com/KT4tdQs.png",
+  "country": "CZ",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "url": "http://88.212.15.50/live/test_nick_jr/playlist.m3u8"
+ },
+ {
+  "name": "Nickelodeon (Czech Republic)",
+  "logo": "https://i.imgur.com/E84jnP8.png",
+  "country": "CZ",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "url": "http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8"
+ },
+ {
+  "name": "Nicktoons (Czech Republic)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
+  "country": "CZ",
+  "headers": {},
+  "url": "http://88.212.15.50/live/test_nicktoons/playlist.m3u8"
+ },
+ {
+  "name": "Knowledge Network",
+  "logo": "https://i.imgur.com/VfofmZZ.png",
+  "country": "Canada",
+  "headers": {},
+  "url": "https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8"
+ },
+ {
+  "name": "TVOKids",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tvokids-logo.svg/960px-Tvokids-logo.svg.png",
+  "country": "Canada",
+  "headers": {},
+  "url": "https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8"
+ },
+ {
+  "name": "13 Kids",
+  "logo": "https://i.imgur.com/8WJUbSD.png",
+  "country": "Chile",
+  "headers": {},
+  "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8"
+ },
+ {
+  "name": "FunBox",
+  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfA8c7azvObSS8VcFnd-xuHh3mcXezXPqgz5R0BFtxuZhYQ8Kovg5DMsY&s=10",
+  "country": "Chile",
+  "headers": {},
+  "url": "http://186.148.196.100:8000/play/a00d"
+ },
+ {
+  "name": "BRTV Kaku Childrens Channel",
+  "logo": "https://i.imgur.com/t8X4wPZ.png",
+  "country": "China",
+  "headers": {},
+  "url": "http://221.120.140.115:8000/play/a01f"
+ },
+ {
+  "name": "CCTV-14 HD",
+  "logo": "https://i.imgur.com/c5SXW7i.png",
+  "country": "China",
+  "headers": {},
+  "url": "http://74.91.26.218:82/live/cctv14hd.m3u8"
+ },
+ {
+  "name": "Fujian Children's Channel",
+  "logo": "https://i.imgur.com/0lhiBNa.png",
+  "country": "China",
+  "headers": {},
+  "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8"
+ },
+ {
+  "name": "Chinola TV",
+  "logo": "https://i.imgur.com/ybud4dI.png",
+  "country": "DO",
+  "headers": {},
+  "url": "https://streamtv.wnetwork.app/chinolatv.m3u8"
+ },
+ {
+  "name": "Tiguerito TV",
+  "logo": "https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg",
+  "country": "DO",
+  "headers": {},
+  "url": "https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8"
+ },
+ {
+  "name": "Tom And Jerry",
+  "logo": "https://gia.tv/streams/pptv/208314.jpg?1750373428",
+  "country": "DO",
+  "headers": {},
+  "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8"
+ },
+ {
+  "name": "4Kids TV",
+  "logo": "https://i.imgur.com/507piHp.png",
+  "country": "DZ",
+  "headers": {},
+  "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8"
+ },
+ {
+  "name": "Amou Yazid TV",
+  "logo": "https://i.imgur.com/L8UPGPC.png",
+  "country": "DZ",
+  "headers": {},
+  "url": "http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8"
+ },
+ {
+  "name": "ETV 2",
+  "logo": "https://i.imgur.com/fUjGHDa.png",
+  "country": "EE",
+  "headers": {},
+  "url": "https://sb.err.ee/live/etv2.m3u8"
+ },
+ {
+  "name": "KidZone Max SD",
+  "logo": "https://i.imgur.com/qJSvxE2.png",
+  "country": "EE",
+  "headers": {
+   "Referer": "https://kidzonemax.lt"
+  },
+  "url": "https://v4-pan-n79-cdn-01.live.cdn.cgates.lt/live/dash/560706/index.mpd"
+ },
+ {
+  "name": "Koogi TV",
+  "logo": "https://i.imgur.com/zojMTP9.png",
+  "country": "Egypt",
+  "headers": {},
+  "url": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8"
+ },
+ {
+  "name": "France 4",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/France_4_2018.svg/960px-France_4_2018.svg.png",
+  "country": "France",
+  "headers": {},
+  "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8"
+ },
+ {
+  "name": "Gulli",
+  "logo": "https://i.imgur.com/kqYssbW.png",
+  "country": "France",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
+  },
+  "url": "http://99.27.51.147:8080/Gulli/index.m3u8"
+ },
+ {
+  "name": "Nickelodeon (France)",
+  "logo": "https://i.imgur.com/E84jnP8.png",
+  "country": "France",
+  "headers": {},
+  "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8"
+ },
+ {
+  "name": "Nickelodeon Junior",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png",
+  "country": "France",
+  "headers": {},
+  "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8"
+ },
+ {
+  "name": "Nicktoons (France)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg",
+  "country": "France",
+  "headers": {},
+  "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8"
+ },
+ {
+  "name": "Persiana Junior",
+  "logo": "https://i.imgur.com/zeKHZYG.png",
+  "country": "France",
+  "headers": {},
+  "url": "https://junhls.persiana.live/hls/stream.m3u8"
+ },
+ {
+  "name": "Avatar (Germany)",
+  "logo": "https://images.pluto.tv/channels/656df599c0fc8800089c75ab/colorLogoPNG.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8"
+ },
+ {
+  "name": "Bob Esponja",
+  "logo": "https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/colorLogoPNG.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8"
+ },
+ {
+  "name": "Drake & Josh",
+  "logo": "https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoPNG.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-65a67c494a10d800085cab06.m3u8"
+ },
+ {
+  "name": "Nick Jr. Club (Germany)",
+  "logo": "https://images.pluto.tv/channels/67f3eb1c443f0671bc03ece8/colorLogoPNG_1748329104247.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8"
+ },
+ {
+  "name": "Nick/Comedy Central +1",
+  "logo": "https://i.imgur.com/08ZUI9k.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "http://90.183.52.46:4000/play/a046/index.m3u8"
+ },
+ {
+  "name": "Nickelodeon (Germany)",
+  "logo": "https://i.imgur.com/E84jnP8.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php"
+ },
+ {
+  "name": "Nickelodeon Classics",
+  "logo": "https://images.pluto.tv/channels/67f3eb800a1beb98767ca748/colorLogoPNG_1749200817646.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-67f3eb800a1beb98767ca748.m3u8"
+ },
+ {
+  "name": "Pluto TV Kids Classics",
+  "logo": "https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8"
+ },
+ {
+  "name": "Pluto TV Kids Classics FR",
+  "logo": "https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-654a58dbf9cc82000868f0fb.m3u8"
+ },
+ {
+  "name": "Pluto TV Retro Toons",
+  "logo": "https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoPNG.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8"
+ },
+ {
+  "name": "Pluto TV Retro Toons GB",
+  "logo": "https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoPNG.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5c5c2b9d8002db3c3e0b1c6d.m3u8"
+ },
+ {
+  "name": "Pluto TV Super Kids",
+  "logo": "https://images.pluto.tv/channels/652557d93fd33c000802f995/colorLogoPNG_1733440546104.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-652557d93fd33c000802f995.m3u8"
+ },
+ {
+  "name": "Pluto TV Teen",
+  "logo": "https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8"
+ },
+ {
+  "name": "Pluto TV Teen FR",
+  "logo": "https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5f8eb99ff17815000784a3b0.m3u8"
+ },
+ {
+  "name": "Pluto TV Teen IT",
+  "logo": "https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-63eb573ba99571000897135b.m3u8"
+ },
+ {
+  "name": "Pluto TV Toons FR",
+  "logo": "https://images.pluto.tv/channels/6880aa28164eb4890282e803/colorLogoPNG_1760522020317.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5f8eba14a4ffb8000764e950.m3u8"
+ },
+ {
+  "name": "RiC",
+  "logo": "https://i.imgur.com/4wMZ8Em.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8"
+ },
+ {
+  "name": "SpongeBob Schwammkopf",
+  "logo": "https://images.pluto.tv/channels/5d00e8adaab96b5635b2a005/colorLogoPNG.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-5d00e8adaab96b5635b2a005.m3u8"
+ },
+ {
+  "name": "Teenage Mutant Ninja Turtles",
+  "logo": "https://images.pluto.tv/channels/62619405c733e8000732d1fe/colorLogoPNG.png",
+  "country": "Germany",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8"
+ },
+ {
+  "name": "Dios Te Ve Kids",
+  "logo": "https://i.imgur.com/GnZicVH.png",
+  "country": "HN",
+  "headers": {},
+  "url": "https://s.emisoras.tv:8081/diostevekids/index.m3u8"
+ },
+ {
+  "name": "Bravo! Kids TV",
+  "logo": "https://i.imgur.com/JcJ6fQ9.png",
+  "country": "HR",
+  "headers": {},
+  "url": "https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8"
+ },
+ {
+  "name": "Disney Channel (Hungary)",
+  "logo": "https://i.imgur.com/aOa73uT.png",
+  "country": "HU",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+  },
+  "url": "http://88.212.7.14/live/disney_channel_hun/index.m3u8"
+ },
+ {
+  "name": "JimJam",
+  "logo": "https://i.imgur.com/ODhkYyx.png",
+  "country": "HU",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "url": "http://88.212.7.14/live/jim_jam_hun/index.m3u8"
+ },
+ {
+  "name": "Kolyokklub",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/K%C3%B6ly%C3%B6kklub_II.svg/1920px-K%C3%B6ly%C3%B6kklub_II.svg.png",
+  "country": "HU",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "url": "http://88.212.7.14/live/kolyokklub_atk/index.m3u8"
+ },
+ {
+  "name": "Minimax (Hungary)",
+  "logo": "https://i.imgur.com/WWOlm1x.png",
+  "country": "HU",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "url": "http://88.212.7.14/live/minimax_hun/index.m3u8"
+ },
+ {
+  "name": "Nick Jr. (Hungary)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+  "country": "HU",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "url": "http://88.212.7.14/live/nick_junior_hun/index.m3u8"
+ },
+ {
+  "name": "Nickelodeon (Hungary)",
+  "logo": "https://i.imgur.com/fXs8f6a.png",
+  "country": "HU",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+  },
+  "url": "http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8"
+ },
+ {
+  "name": "Nicktoons (Hungary)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
+  "country": "HU",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "url": "http://88.212.7.14/live/nicktoons_hungary/index.m3u8"
+ },
+ {
+  "name": "TV2 Kids",
+  "logo": "https://i.imgur.com/Zltlezm.png",
+  "country": "HU",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+  },
+  "url": "http://88.212.7.14/live/tv2_kids/index.m3u8"
+ },
+ {
+  "name": "Cula4",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Cula4_Purple_2022_%281%29.svg/960px-Cula4_Purple_2022_%281%29.svg.png",
+  "country": "IE",
+  "headers": {
+   "User-Agent": "Win64",
+   "Referer": "https://www.cula4.com"
+  },
+  "url": "http://41.180.140.146:4200/bysid/2106"
+ },
+ {
+  "name": "Afarin TV",
+  "logo": "https://i.imgur.com/6MnXD7g.png",
+  "country": "IQ",
+  "headers": {},
+  "url": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8"
+ },
+ {
+  "name": "Kids TV",
+  "logo": "https://i.imgur.com/B5YiUIP.png",
+  "country": "Indonesia",
+  "headers": {},
+  "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8"
+ },
+ {
+  "name": "VTV (Indonesia)",
+  "logo": "https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png",
+  "country": "Indonesia",
+  "headers": {
+   "Referer": "https://youtv.live/"
+  },
+  "url": "https://flv.intechmedia.net/live/ch107.m3u8"
+ },
+ {
+  "name": "A+ Kids",
+  "logo": "https://imgur.com/ZUVvwC0.png",
+  "country": "Israel",
+  "headers": {},
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8"
+ },
+ {
+  "name": "Arutz HaKochavim",
+  "logo": "https://upload.wikimedia.org/wikipedia/he/5/59/%D7%A2%D7%A8%D7%95%D7%A5_%D7%94%D7%9B%D7%95%D7%9B%D7%91%D7%99%D7%9D_%D7%9C%D7%95%D7%92%D7%95_2024.png",
+  "country": "Israel",
+  "headers": {},
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8"
+ },
+ {
+  "name": "Arutz HaYeladim",
+  "logo": "https://i.imgur.com/n1KusFW.png",
+  "country": "Israel",
+  "headers": {},
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8"
+ },
+ {
+  "name": "FOMO",
+  "logo": "https://www.kidstv.co.il/wp-content/uploads/2024/07/fomo-logo-1024x576.png",
+  "country": "Israel",
+  "headers": {},
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8"
+ },
+ {
+  "name": "Junior",
+  "logo": "https://i.imgur.com/w8fYTnw.png",
+  "country": "Israel",
+  "headers": {},
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8"
+ },
+ {
+  "name": "Logi",
+  "logo": "https://www.kidstv.co.il/wp-content/uploads/2024/07/logi-logo-1024x1024.png",
+  "country": "Israel",
+  "headers": {},
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8"
+ },
+ {
+  "name": "Pele",
+  "logo": "https://pele.tv/wp-content/uploads/sites/10/2024/04/%D7%9C%D7%95%D7%92%D7%95-%D7%A4%D7%9C%D7%90-%D7%A2%D7%9D-%D7%A8%D7%A7%D7%A2-%D7%A9%D7%A7%D7%95%D7%A3-%D7%95%D7%A7%D7%95%D7%A0%D7%98%D7%95%D7%A8-%D7%9C%D7%91%D7%9F-2-1.png",
+  "country": "Israel",
+  "headers": {},
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8"
+ },
+ {
+  "name": "Yalduti",
+  "logo": "https://i.imgur.com/gzEiHXT.png",
+  "country": "Israel",
+  "headers": {},
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8"
+ },
+ {
+  "name": "Yalduti Songs",
+  "logo": "https://i.imgur.com/cAo4Npm.png",
+  "country": "Israel",
+  "headers": {},
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8"
+ },
+ {
+  "name": "Yoyo",
+  "logo": "https://www.kidstv.co.il/wp-content/uploads/2024/07/yoyo-logo.png",
+  "country": "Israel",
+  "headers": {},
+  "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8"
+ },
+ {
+  "name": "BeJoy.kids",
+  "logo": "https://bejoy.kids/wp-content/uploads/2025/09/Logo_Bejoy.png",
+  "country": "Italy",
+  "headers": {},
+  "url": "https://stream.paroledivita.org/bejoy.m3u8"
+ },
+ {
+  "name": "Boing (Italy) HD",
+  "logo": "https://i.imgur.com/rabKj9i.png",
+  "country": "Italy",
+  "headers": {},
+  "url": "https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8"
+ },
+ {
+  "name": "Cartoonito (Italy) HD",
+  "logo": "https://i.imgur.com/6vYWCD0.png",
+  "country": "Italy",
+  "headers": {},
+  "url": "https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8"
+ },
+ {
+  "name": "Iunior TV",
+  "logo": "https://i.imgur.com/FBOJnfT.png",
+  "country": "Italy",
+  "headers": {},
+  "url": "https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8"
+ },
+ {
+  "name": "Nick Jr. (Italy)",
+  "logo": "https://i.imgur.com/6p3eFgf.png",
+  "country": "Italy",
+  "headers": {},
+  "url": "http://102.129.186.182:81/nick/index.m3u8"
+ },
+ {
+  "name": "Rai Yoyo",
+  "logo": "https://i.imgur.com/9gCxiDy.png",
+  "country": "Italy",
+  "headers": {},
+  "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8"
+ },
+ {
+  "name": "Super!",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Super%21_logo_2021.svg/960px-Super%21_logo_2021.svg.png",
+  "country": "Italy",
+  "headers": {},
+  "url": "https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8"
+ },
+ {
+  "name": "Akili Kids!",
+  "logo": "https://i.imgur.com/xFm2co6.png",
+  "country": "KE",
+  "headers": {},
+  "url": "https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8"
+ },
+ {
+  "name": "Balapan International",
+  "logo": "https://otv.server-img.lfstrm.tv/images/channel_logos/logo_638108d82e47243302bc81f1.png",
+  "country": "KZ",
+  "headers": {},
+  "url": "https://live-3.otcnet.ru/Balapan/index.m3u8"
+ },
+ {
+  "name": "EBS Kids",
+  "logo": "https://i.imgur.com/62oo8Bx.png",
+  "country": "Korea",
+  "headers": {},
+  "url": "https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8"
+ },
+ {
+  "name": "Taha TV",
+  "logo": "https://i.imgur.com/hdsrxvX.png",
+  "country": "LB",
+  "headers": {},
+  "url": "https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8"
+ },
+ {
+  "name": "Upin & Ipin Channel",
+  "logo": "https://videocdn.bamboo-cloud.com/p/11261/sp/1126100/thumbnail/entry_id/0_bfi3ryy4/version/100002/width/800",
+  "country": "MY",
+  "headers": {},
+  "url": "https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8"
+ },
+ {
+  "name": "Reino Infantil",
+  "logo": "https://i.imgur.com/oAygpDw.png",
+  "country": "MZ",
+  "headers": {},
+  "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8"
+ },
+ {
+  "name": "El Chavo TV",
+  "logo": "https://gia.tv/streams/pptv/211465.png",
+  "country": "Mexico",
+  "headers": {},
+  "url": "https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8"
+ },
+ {
+  "name": "Chikitoonz",
+  "logo": "https://chikitoonz.com/site/wp-content/uploads/2024/08/logochikitoonz2.png",
+  "country": "Peru",
+  "headers": {},
+  "url": "http://45.70.201.81:8000/play/a00p/index.m3u8"
+ },
+ {
+  "name": "Peques TV",
+  "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767647409377/6123aa5e7fc7.png",
+  "country": "Peru",
+  "headers": {},
+  "url": "https://live-evg7.tv360.bitel.com.pe/bitel/pequestv/playlist.m3u8"
+ },
+ {
+  "name": "4 Fun Kids",
+  "logo": "https://i.imgur.com/2JO5Y8c.png",
+  "country": "Poland",
+  "headers": {},
+  "url": "https://stream.4fun.tv:8889/hls/4fk.m3u8"
+ },
+ {
+  "name": "Disney Channel (Poland) HD",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+  "country": "Poland",
+  "headers": {},
+  "url": "http://185.227.34.179:8080/disney-channel-hd/index.m3u8"
+ },
+ {
+  "name": "Disney XD (Poland)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
+  "country": "Poland",
+  "headers": {},
+  "url": "http://185.227.34.179:8080/disney-xd/index.m3u8"
+ },
+ {
+  "name": "Kuriakos Kids",
+  "logo": "https://i.imgur.com/SRX6EPY.png",
+  "country": "Portugal",
+  "headers": {},
+  "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8"
+ },
+ {
+  "name": "Baraem",
+  "logo": "https://i.imgur.com/7woV4Cz.png",
+  "country": "QA",
+  "headers": {},
+  "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8"
+ },
+ {
+  "name": "JeemTV",
+  "logo": "https://i.imgur.com/dvCrNQ8.png",
+  "country": "QA",
+  "headers": {},
+  "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8"
+ },
+ {
+  "name": "DeParinti.ro",
+  "logo": "https://assets.antenaplay.ro/2023/11/21/EO57SfnF8caVPEaQFs4Z.png",
+  "country": "Romania",
+  "headers": {},
+  "url": "https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8"
+ },
+ {
+  "name": "Disney Channel (Romania)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+  "country": "Romania",
+  "headers": {},
+  "url": "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8"
+ },
+ {
+  "name": "Disney Junior (Romania)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+  "country": "Romania",
+  "headers": {},
+  "url": "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8"
+ },
+ {
+  "name": "Minimax (Romania)",
+  "logo": "https://upload.wikimedia.org/wikipedia/en/b/ba/Minimax_2021.svg",
+  "country": "Romania",
+  "headers": {},
+  "url": "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/usergendxny9zrnd.m3u8"
+ },
+ {
+  "name": "Nick Jr. (Romania)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+  "country": "Romania",
+  "headers": {},
+  "url": "http://91.235.165.117:8001/play/a038/index.m3u8"
+ },
+ {
+  "name": "Nickelodeon (Romania)",
+  "logo": "https://static.wikia.nocookie.net/logopedia/images/6/60/Nickelodeon_Splat_2023.png/revision/latest?cb=20241009234318",
+  "country": "Romania",
+  "headers": {},
+  "url": "http://91.235.165.117:8001/play/a05z/index.m3u8"
+ },
+ {
+  "name": "Nicktoons (Romania)",
+  "logo": "https://static.wikia.nocookie.net/logopedia/images/7/71/NickToons_US_2023_Splat_Variant.png/revision/latest?cb=20251214221939",
+  "country": "Romania",
+  "headers": {},
+  "url": "http://91.235.165.117:8001/play/a061/index.m3u8"
+ },
+ {
+  "name": "TraLaLa DSN",
+  "logo": "https://tralaladsn.ro/assets/identity/logo.svg",
+  "country": "Romania",
+  "headers": {},
+  "url": "https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8"
+ },
+ {
+  "name": "TraLaLa TV",
+  "logo": "https://i.imgur.com/xJBMnjy.png",
+  "country": "Romania",
+  "headers": {},
+  "url": "https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8"
+ },
+ {
+  "name": "ANTENNA Kids",
+  "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png",
+  "country": "Russia",
+  "headers": {},
+  "url": "https://live.antenna-tv.com/detskoe/index.m3u8"
+ },
+ {
+  "name": "Baby Time",
+  "logo": "https://i.imgur.com/lW3WIBD.png",
+  "country": "Russia",
+  "headers": {},
+  "url": "http://178.134.1.158:8081/babytime/index.m3u8"
+ },
+ {
+  "name": "Carousel",
+  "logo": "https://i.imgur.com/4wmnx1W.png",
+  "country": "Russia",
+  "headers": {},
+  "url": "https://stream.russian-tv.com/stream?channel=karusel"
+ },
+ {
+  "name": "Carousel +4",
+  "logo": "https://i.imgur.com/4wmnx1W.png",
+  "country": "Russia",
+  "headers": {},
+  "url": "http://185.37.150.46/Karusel/index.m3u8"
+ },
+ {
+  "name": "Cartoon Classics (Russia)",
+  "logo": "https://sales.planbkino.tv//b/c/471.png",
+  "country": "Russia",
+  "headers": {},
+  "url": "http://88.218.242.237:8001/Cartoon_Classics"
+ },
+ {
+  "name": "Smotrim 100% Detskoe",
+  "logo": "https://i.imgur.com/1hsNeTa.png",
+  "country": "Russia",
+  "headers": {},
+  "url": "https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8"
+ },
+ {
+  "name": "Tamyr",
+  "logo": "https://i.imgur.com/Ia3acCB.png",
+  "country": "Russia",
+  "headers": {},
+  "url": "https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8"
+ },
+ {
+  "name": "Tooku",
+  "logo": "https://tooku.ru/wp-content/uploads/2024/11/tooku-kanal-logo.png",
+  "country": "Russia",
+  "headers": {},
+  "url": "http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8"
+ },
+ {
+  "name": "Avatar (Sweden)",
+  "logo": "https://images.pluto.tv/channels/61c09b48d6d97900076e91c5/colorLogoPNG.png",
+  "country": "SE",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8"
+ },
+ {
+  "name": "Pluto TV Juniorklubben",
+  "logo": "https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png",
+  "country": "SE",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-61c0b7eb8929e40007ff5125.m3u8"
+ },
+ {
+  "name": "Pluto TV Juniorklubben DK",
+  "logo": "https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png",
+  "country": "SE",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-61c09a78bd194c0008decc28.m3u8"
+ },
+ {
+  "name": "Pluto TV Juniorklubben NO",
+  "logo": "https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png",
+  "country": "SE",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-61c1d459fbb4b50007d24647.m3u8"
+ },
+ {
+  "name": "Pluto TV Klassiske tegnefilm",
+  "logo": "https://images.pluto.tv/channels/67f508992ebe80e2929b5c98/colorLogoPNG_1748955041610.png",
+  "country": "SE",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-67f508992ebe80e2929b5c98.m3u8"
+ },
+ {
+  "name": "Pluto TV Klassiske tegnefilmer",
+  "logo": "https://images.pluto.tv/channels/67f508f68ddd60c57dc44766/colorLogoPNG_1748955225113.png",
+  "country": "SE",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-67f508f68ddd60c57dc44766.m3u8"
+ },
+ {
+  "name": "Pluto TV Tecknade klassiker",
+  "logo": "https://images.pluto.tv/channels/67f5095a3481170e6843d95d/colorLogoPNG_1748955339418.png",
+  "country": "SE",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-67f5095a3481170e6843d95d.m3u8"
+ },
+ {
+  "name": "Pluto TV Tecknat",
+  "logo": "https://images.pluto.tv/channels/61c0b6f028e94c000782684a/colorLogoPNG_1749627909756.png",
+  "country": "SE",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-61c0b6f028e94c000782684a.m3u8"
+ },
+ {
+  "name": "Pluto TV Tegnefilm",
+  "logo": "https://images.pluto.tv/channels/61c09938e0d3a700072b68b1/colorLogoPNG_1749627293329.png",
+  "country": "SE",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-61c09938e0d3a700072b68b1.m3u8"
+ },
+ {
+  "name": "Pluto TV Tegnefilm NO",
+  "logo": "https://images.pluto.tv/channels/61c09938e0d3a700072b68b1/colorLogoPNG_1749627293329.png",
+  "country": "SE",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-61c1e914bf8c520007a93ff1.m3u8"
+ },
+ {
+  "name": "Pluto TV Ungdomsserier",
+  "logo": "https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/colorLogoPNG_1748270797322.png",
+  "country": "SE",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-67f3fc1707d2ba4121bd34a8.m3u8"
+ },
+ {
+  "name": "Pluto TV Ungdomsserier DK",
+  "logo": "https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/colorLogoPNG_1748270797322.png",
+  "country": "SE",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-67f3fb1cdea1c5e0d588ac1b.m3u8"
+ },
+ {
+  "name": "Pluto TV Ungdomsserier NO",
+  "logo": "https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/colorLogoPNG_1748270797322.png",
+  "country": "SE",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-67f3fb7d07d2ba4121bd0c8b.m3u8"
+ },
+ {
+  "name": "SvampBob Fyrkant",
+  "logo": "https://images.pluto.tv/channels/61c0ba0816e2fd00086cb6b1/colorLogoPNG.png",
+  "country": "SE",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-61c0ba0816e2fd00086cb6b1.m3u8"
+ },
+ {
+  "name": "SvampeBob Firkant",
+  "logo": "https://images.pluto.tv/channels/61c09ac98a80a4000703f992/colorLogoPNG.png",
+  "country": "SE",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-61c09ac98a80a4000703f992.m3u8"
+ },
+ {
+  "name": "SvampeBob Firkant NO",
+  "logo": "https://images.pluto.tv/channels/61c09ac98a80a4000703f992/colorLogoPNG.png",
+  "country": "SE",
+  "headers": {},
+  "url": "https://jmp2.uk/plu-61c1d59a244e500007581861.m3u8"
+ },
+ {
+  "name": "Cartoon Network Asia HD",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+  "country": "SG",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+  },
+  "url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8"
+ },
+ {
+  "name": "Cartoonito Asia HD",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+  "country": "SG",
+  "headers": {
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+  },
+  "url": "http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8"
+ },
+ {
+  "name": "ZooMoo",
+  "logo": "https://i.imgur.com/ciTJrnl.png",
+  "country": "SG",
+  "headers": {},
+  "url": "https://zoomoo-samsungau.amagi.tv/playlist.m3u8"
+ },
+ {
+  "name": "ducktv",
+  "logo": "https://i.imgur.com/gRFQ35W.png",
+  "country": "SK",
+  "headers": {},
+  "url": "https://jmp2.uk/stvp-ESBC4700001GR"
+ },
+ {
+  "name": "ducktv HD",
+  "logo": "https://i.imgur.com/gRFQ35W.png",
+  "country": "SK",
+  "headers": {},
+  "url": "https://dash3.antik.sk/live/duck_tv/index.m3u8"
+ },
+ {
+  "name": "ducktv PLUS",
+  "logo": "https://i.imgur.com/RFhxfOx.png",
+  "country": "SK",
+  "headers": {},
+  "url": "https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8"
+ },
+ {
+  "name": "TVCARiB Kids & Teens",
+  "logo": "https://i.imgur.com/fvGlwKo.png",
+  "country": "SX",
+  "headers": {},
+  "url": "https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8"
+ },
+ {
+  "name": "Atfal & Mawaheb TV",
+  "logo": "https://i.imgur.com/Y2BqP9m.png",
+  "country": "Saudi Arabia",
+  "headers": {},
+  "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8"
+ },
+ {
+  "name": "Boing (Spain)",
+  "logo": "https://i.imgur.com/nUYuCAP.png",
+  "country": "Spain",
+  "headers": {},
+  "url": "http://digisat.ddns.net:4022/udp/239.0.5.177:8208"
+ },
+ {
+  "name": "Clan",
+  "logo": "https://i.ibb.co/vv3FC2Nv/clan.png",
+  "country": "Spain",
+  "headers": {},
+  "url": "https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8"
+ },
+ {
+  "name": "Logos TV Kids",
+  "logo": "https://i.imgur.com/Kr3U3Ub.png",
+  "country": "Spain",
+  "headers": {},
+  "url": "https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8"
+ },
+ {
+  "name": "TVG Cativos",
+  "logo": "https://i.imgur.com/rS9i9RL.png",
+  "country": "Spain",
+  "headers": {},
+  "url": "https://crtvg-xabarinr2-schlive.flumotion.cloud/crtvglive/smil:channel7PRG.smil/playlist.m3u8"
+ },
+ {
+  "name": "TVG Infantil",
+  "logo": "https://i.imgur.com/brsE5Ow.png",
+  "country": "Spain",
+  "headers": {},
+  "url": "https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8"
+ },
+ {
+  "name": "TVG Mocinos",
+  "logo": "https://i.imgur.com/rS9i9RL.png",
+  "country": "Spain",
+  "headers": {},
+  "url": "https://crtvg-xabarinr3-schlive.flumotion.cloud/crtvglive/smil:channel8PRG.smil/playlist.m3u8"
+ },
+ {
+  "name": "TVG Pequerrechos",
+  "logo": "https://i.imgur.com/rS9i9RL.png",
+  "country": "Spain",
+  "headers": {},
+  "url": "https://crtvg-xabarinr1-schlive.flumotion.cloud/crtvglive/smil:channel6PRG.smil/playlist.m3u8"
+ },
+ {
+  "name": "Boom",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/a/af/BoomThailand2025.png",
+  "country": "Thailand",
+  "headers": {},
+  "url": "https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8"
+ },
+ {
+  "name": "Cartoon Network (Turkiye)",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+  "country": "Turkey",
+  "headers": {},
+  "url": "http://176.65.153.40:6002/play/a013/index.m3u8"
+ },
+ {
+  "name": "Minika Cocuk",
+  "logo": "https://i.imgur.com/VCywMTv.png",
+  "country": "Turkey",
+  "headers": {},
+  "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8"
+ },
+ {
+  "name": "Minika Go",
+  "logo": "https://i.imgur.com/qIoipDq.png",
+  "country": "Turkey",
+  "headers": {},
+  "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8"
+ },
+ {
+  "name": "Spacetoon Turkey",
+  "logo": "https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png",
+  "country": "Turkey",
+  "headers": {
+   "Referer": "https://spacetoon.com.tr/"
+  },
+  "url": "https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8"
+ },
+ {
+  "name": "TRT Diyanet Cocuk",
+  "logo": "https://i.imgur.com/8PmXz9t.png",
+  "country": "Turkey",
+  "headers": {},
+  "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8"
+ },
+ {
+  "name": "Cartoon Network Arabic",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png",
+  "country": "UAE",
+  "headers": {},
+  "url": "http://149.100.11.252:8000/play/a056/index.m3u8"
+ },
+ {
+  "name": "MBC 3",
+  "logo": "https://i.imgur.com/PVt8OPN.png",
+  "country": "UAE",
+  "headers": {},
+  "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8"
+ },
+ {
+  "name": "Nick Jr. Arabia",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+  "country": "UAE",
+  "headers": {},
+  "url": "http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8"
+ },
+ {
+  "name": "Nickelodeon Arabia",
+  "logo": "https://i.imgur.com/E84jnP8.png",
+  "country": "UAE",
+  "headers": {},
+  "url": "http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8"
+ },
+ {
+  "name": "Nicktoons Arabia",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
+  "country": "UAE",
+  "headers": {},
+  "url": "http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8"
+ },
+ {
+  "name": "Spacetoon Arabic",
+  "logo": "https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png",
+  "country": "UAE",
+  "headers": {
+   "Referer": "https://spacetoon.com"
+  },
+  "url": "https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8"
+ },
+ {
+  "name": "Lale",
+  "logo": "https://i.imgur.com/CNhqVHd.png",
+  "country": "Ukraine",
+  "headers": {
+   "User-Agent": "curl/8.16.0"
+  },
+  "url": "https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8"
+ },
+ {
+  "name": "Pixel TV",
+  "logo": "https://i.imgur.com/ECro8Ah.png",
+  "country": "Ukraine",
+  "headers": {},
+  "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8"
+ },
+ {
+  "name": "PLUSPLUS",
+  "logo": "https://i.imgur.com/9bPhStm.png",
+  "country": "Ukraine",
+  "headers": {},
+  "url": "http://194.213.121.1:4321/udp/228.0.3.61:1234"
+ },
+ {
+  "name": "123TV",
+  "logo": "https://i.imgur.com/xXGeZms.png",
+  "country": "VE",
+  "headers": {},
+  "url": "http://200.59.191.177:8000/play/a0lb/index.m3u8"
+ },
+ {
+  "name": "ON BiBi",
+  "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab8%20-%20ON%20BiBi.png",
+  "country": "Vietnam",
+  "headers": {},
+  "url": "https://freem3u.xyz/api/live/play.m3u8?vid=178"
+ },
+ {
+  "name": "ON Kids",
+  "logo": "https://i.ibb.co/RGsg8XfM/IMG-2512.webp",
+  "country": "Vietnam",
+  "headers": {},
+  "url": "https://freem3u.xyz/api/live/play.m3u8?vid=179"
+ }
+]

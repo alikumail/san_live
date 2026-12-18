@@ -91,11 +91,16 @@ class LivePlayer {
 
     const shaka = new ShakaPlayer(video as any);
     this.shaka = shaka;
-    shaka.load(channel.url, channel.headers, (message: string) => {
-      if (gen === this.generation) {
-        this.fail(message);
-      }
-    });
+    shaka.load(
+      channel.url,
+      channel.headers,
+      (message: string) => {
+        if (gen === this.generation) {
+          this.fail(message);
+        }
+      },
+      { hlsSequenceMode: channel.hlsSequenceMode },
+    );
 
     this.startTimer = setTimeout(() => {
       if (gen === this.generation && this.state.status === 'loading') {
@@ -187,6 +192,7 @@ class LivePlayer {
       clearTimeout(this.startTimer);
       this.startTimer = null;
     }
+    console.info(`[LivePlayer] ${this.state.channel?.name}: failed (${message})`);
     this.setState({ status: 'error', error: message });
   }
 
@@ -194,6 +200,9 @@ class LivePlayer {
     if (this.startTimer) {
       clearTimeout(this.startTimer);
       this.startTimer = null;
+    }
+    if (this.state.status !== 'playing') {
+      console.info(`[LivePlayer] ${this.state.channel?.name}: playing`);
     }
     this.setState({ status: 'playing', error: null });
   };

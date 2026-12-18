@@ -16,6 +16,14 @@ export const FAVORITES_OPTION: PlaylistOption = {
   url: '',
 };
 
+/** Start-screen option with German cartoon and kids channels (see cartoons.ts). */
+export const CARTOONS_OPTION: PlaylistOption = {
+  id: 'cartoons',
+  name: 'Cartoons',
+  nativeName: 'Kids',
+  url: '',
+};
+
 /** Languages offered on the start screen. Add more entries here. */
 export const PLAYLISTS: PlaylistOption[] = [
   {
@@ -23,18 +31,6 @@ export const PLAYLISTS: PlaylistOption[] = [
     name: 'Urdu',
     nativeName: 'اردو',
     url: 'https://iptv-org.github.io/iptv/languages/urd.m3u',
-  },
-  {
-    id: 'pus',
-    name: 'Pashto',
-    nativeName: 'پښتو',
-    url: 'https://iptv-org.github.io/iptv/languages/pus.m3u',
-  },
-  {
-    id: 'pan',
-    name: 'Panjabi',
-    nativeName: 'ਪੰਜਾਬੀ',
-    url: 'https://iptv-org.github.io/iptv/languages/pan.m3u',
   },
 ];
 

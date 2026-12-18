@@ -75,6 +75,7 @@ export class ShakaPlayer {
     uri: string,
     headers: Record<string, string>,
     onError: (message: string) => void,
+    options: { hlsSequenceMode?: boolean } = {},
   ): Promise<void> {
     registerNetworking();
 
@@ -101,8 +102,8 @@ export class ShakaPlayer {
         retryParameters: { maxAttempts: 3, timeout: 15000 },
       },
       manifest: {
-        // Same setting as Amazon's Vega sample
-        hls: { sequenceMode: false },
+        // Off as in Amazon's Vega sample; on for streams with separate .aac audio files
+        hls: { sequenceMode: options.hlsSequenceMode ?? false },
         retryParameters: { maxAttempts: 2, timeout: 15000 },
       },
       abr: {

@@ -13,6 +13,10 @@ export interface Channel {
   headers: Record<string, string>;
   /** Set for YouTube Live channels, which play in YouTube's embedded player. */
   youtubeChannelId?: string;
+  /** Built-in channel added by the app (starts in Favorites). */
+  builtIn?: boolean;
+  /** Play this HLS stream in Shaka's sequence mode (streams with separate .aac audio files). */
+  hlsSequenceMode?: boolean;
 }
 
 export const ALL_CATEGORY = 'All';
