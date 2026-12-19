@@ -6,6 +6,23 @@
   <!-- Send this site's address to YouTube, which requires it for embedded players -->
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>SanLive player</title>
+  <script>
+    // ?direct=1: go straight on to YouTube's own player page. Coming from this page, YouTube
+    // knows which site the player is on, and the app can run its scripts (ad blocking, ad
+    // skipping) inside YouTube's page. Without direct=1 the page embeds YouTube as before.
+    (function () {
+      var q = new URLSearchParams(location.search);
+      var v = q.get('v');
+      var channel = q.get('channel');
+      if (q.get('direct') !== '1' || (!v && !channel)) { return; }
+      window.slRedirecting = true;
+      location.replace('https://www.youtube.com/embed/' +
+        (v ? encodeURIComponent(v) + '?' : 'live_stream?channel=' + encodeURIComponent(channel) + '&') +
+        'autoplay=1&controls=0&playsinline=1&rel=0&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1' +
+        '&origin=' + encodeURIComponent(location.origin) +
+        '&widget_referrer=' + encodeURIComponent(location.origin + location.pathname));
+    })();
+  </script>
   <!-- Open the connections to YouTube while the page is still loading -->
   <link rel="preconnect" href="https://www.youtube.com">
   <link rel="preconnect" href="https://www.google.com">
@@ -114,7 +131,9 @@
 
     // With an API key, use the channel's current live video (from the 30-minute cache when
     // possible); without one, start at once with the id the app knows.
-    (YOUTUBE_API_KEY ? findLiveVideo() : Promise.resolve(null)).then(function (id) {
+    if (window.slRedirecting) {
+      // on our way to YouTube's page
+    } else (YOUTUBE_API_KEY ? findLiveVideo() : Promise.resolve(null)).then(function (id) {
       var videoId = id || fallbackVideoId;
       if (videoId) { createPlayer(videoId); } else { report({ error: 'This channel is not live right now' }); }
     });

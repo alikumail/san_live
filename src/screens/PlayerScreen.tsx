@@ -6,7 +6,7 @@ import { favorites, useFavoritesVersion } from '../favorites';
 import { Channel } from '../m3u';
 import { livePlayer } from '../player/LivePlayer';
 import { VideoSurface, useLivePlayerState } from '../player/VideoSurface';
-import { YouTubeView } from '../player/YouTubeView';
+import { AdInfo, YouTubeView, YouTubeViewHandle } from '../player/YouTubeView';
 import { COLORS } from '../theme';
 import { s } from '../scale';
 
@@ -31,9 +31,15 @@ export default function PlayerScreen({ channels, index, onChangeIndex }: Props) 
 
   const isYouTube = !!channel.youtubeChannelId;
 
+  // YouTube ad showing: OK / ▶ / ⏯ / ⏩ skip it
+  const youtube = useRef<YouTubeViewHandle>(null);
+  const [ad, setAd] = useState<AdInfo | null>(null);
+  const onAd = useCallback((a: AdInfo) => setAd(a.showing ? a : null), []);
+
   // Start (or keep) this channel playing. YouTube channels play in their own
   // web view, so the shared live player is stopped for them.
   useEffect(() => {
+    setAd(null);
     if (channel.youtubeChannelId) {
       livePlayer.stop();
     } else {
@@ -91,6 +97,18 @@ export default function PlayerScreen({ channels, index, onChangeIndex }: Props) 
     if (!evt || evt.eventKeyAction !== KEY_DOWN) {
       return;
     }
+    if (ad && isYouTube) {
+      switch (evt.eventType) {
+        case 'select':
+        case 'right':
+        case 'playpause':
+        case 'play':
+        case 'fastforward':
+        case 'skip_forward':
+          youtube.current?.skipAd();
+          return;
+      }
+    }
     switch (evt.eventType) {
       case 'up':
       case 'page_up':
@@ -139,7 +157,13 @@ export default function PlayerScreen({ channels, index, onChangeIndex }: Props) 
     <View style={[styles.container, { width, height }]}>
       {/* New surface per channel: the previous player's surface can't be reused */}
       {isYouTube ? (
-        <YouTubeView key={channel.id} channelId={channel.youtubeChannelId as string} style={{ width, height }} />
+        <YouTubeView
+          key={channel.id}
+          ref={youtube}
+          channelId={channel.youtubeChannelId as string}
+          style={{ width, height }}
+          onAd={onAd}
+        />
       ) : (
         <VideoSurface key={player.channel?.id ?? 'none'} style={{ width, height }} />
       )}
@@ -167,6 +191,13 @@ export default function PlayerScreen({ channels, index, onChangeIndex }: Props) 
         </View>
       )}
 
+      {ad && isYouTube && (
+        <View style={styles.adBanner} pointerEvents="none">
+          <Text style={styles.adLabel}>Ad</Text>
+          <Text style={styles.adText}>OK / ▶ skip ad</Text>
+        </View>
+      )}
+
       {bannerVisible && (
         <View style={styles.banner} pointerEvents="none">
           {bannerChannel.logo ? (
@@ -191,6 +222,29 @@ export default function PlayerScreen({ channels, index, onChangeIndex }: Props) 
 
 const styles = StyleSheet.create({
   container: { backgroundColor: '#000' },
+  adBanner: {
+    position: 'absolute',
+    right: s(60),
+    top: s(60),
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: COLORS.overlay,
+    borderRadius: s(12),
+    paddingHorizontal: s(28),
+    paddingVertical: s(18),
+    zIndex: 4,
+  },
+  adLabel: {
+    color: '#000',
+    backgroundColor: COLORS.accent,
+    fontSize: s(26),
+    fontWeight: 'bold',
+    borderRadius: s(6),
+    paddingHorizontal: s(12),
+    paddingVertical: s(4),
+    marginRight: s(20),
+  },
+  adText: { color: COLORS.text, fontSize: s(32), fontWeight: 'bold' },
   center: {
     ...StyleSheet.absoluteFillObject,
     alignItems: 'center',

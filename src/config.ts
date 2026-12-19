@@ -53,3 +53,19 @@ export const STREAM_START_TIMEOUT_MS = 20000;
  * Example: 'https://yourname.github.io/sanlive-player/'
  */
 export const YOUTUBE_PLAYER_PAGE = 'https://alikumail.github.io/san_live/youtube-player/';
+
+/**
+ * true: open YouTube's own player page directly, so ads can be blocked and skipped
+ * (see src/player/directPlayer.ts). If YouTube refuses it, the app falls back to
+ * YOUTUBE_PLAYER_PAGE by itself. false: always use YOUTUBE_PLAYER_PAGE (no ad blocking).
+ */
+export const DIRECT_PLAYER = true;
+
+/** Block and skip YouTube ads in the direct player. */
+export const BLOCK_ADS = true;
+
+/**
+ * With BLOCK_ADS: also run Ghostery's YouTube rules (src/player/ghosteryRules.ts).
+ * When ads start getting through again, update them: npm run update-adblock.
+ */
+export const GHOSTERY_RULES = true;

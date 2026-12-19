@@ -11,7 +11,8 @@
     "build:release": "react-native build-kepler --build-type Release",
     "build:debug": "react-native build-kepler --build-type Debug",
     "build:app": "npm-run-all build:release build:debug",
-    "clean": "rm -rf build bundle kepler-build node_modules package-lock.json generated shaka-setup/shaka-player"
+    "clean": "rm -rf build bundle kepler-build node_modules package-lock.json generated shaka-setup/shaka-player",
+    "update-adblock": "node scripts/build-ghostery.mjs"
   },
   "dependencies": {
     "@amazon-devices/react-native-async-storage__async-storage": "~2.1.0",
@@ -28,6 +29,7 @@
     "@babel/core": "^7.25.2",
     "@babel/plugin-transform-react-jsx": "^7.25.2",
     "@babel/runtime": "^7.25.0",
+    "@ghostery/adblocker": "^2.20.3",
     "@react-native-community/cli": "^20.0.0",
     "@react-native/babel-preset": "0.83.0",
     "@react-native/metro-config": "0.83.0",
