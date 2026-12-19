@@ -6,9 +6,33 @@
   <!-- Send this site's address to YouTube, which requires it for embedded players -->
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>LearnGerman player</title>
+  <script>
+    // ?direct=1: go straight on to YouTube's own player page. Coming from this page, YouTube
+    // knows which site the player is on, and the app can run its scripts (ad skipping,
+    // subtitles) inside YouTube's page. Without direct=1 the page embeds YouTube as before.
+    (function () {
+      var q = new URLSearchParams(location.search);
+      var v = q.get('v');
+      if (q.get('direct') !== '1' || !v) { return; }
+      var start = Math.max(0, Math.floor(Number(q.get('start')) || 0));
+      var cc = q.get('cc');
+      window.lgRedirecting = true;
+      location.replace('https://www.youtube.com/embed/' + encodeURIComponent(v) +
+        '?autoplay=1&controls=0&playsinline=1&rel=0&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1' +
+        '&start=' + start + (cc && cc !== 'off' ? '&cc_load_policy=1&cc_lang_pref=' + encodeURIComponent(cc) : '') +
+        '&origin=' + encodeURIComponent(location.origin) +
+        '&widget_referrer=' + encodeURIComponent(location.origin + location.pathname));
+    })();
+  </script>
+  <!-- Open the connections to YouTube while the page is still loading -->
+  <link rel="preconnect" href="https://www.youtube.com">
+  <link rel="preconnect" href="https://www.google.com">
+  <link rel="preconnect" href="https://i.ytimg.com">
+  <link rel="preconnect" href="https://s.ytimg.com">
+  <link rel="dns-prefetch" href="https://redirector.googlevideo.com">
   <style>
     html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
-    #player { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #player { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   </style>
 </head>
 <body>
@@ -72,18 +96,23 @@
       }
     };
 
-    if (!videoId) {
+    if (window.lgRedirecting) {
+      // on our way to YouTube's page
+    } else if (!videoId) {
       send({ type: 'error', message: 'No video given' });
     } else {
+      // The video starts loading in its frame right away; YouTube's script attaches to it when it arrives
+      var frame = document.createElement('iframe');
+      frame.id = 'player';
+      frame.allow = 'autoplay; encrypted-media';
+      frame.src = 'https://www.youtube.com/embed/' + encodeURIComponent(videoId) +
+        '?autoplay=1&controls=0&playsinline=1&rel=0&modestbranding=1&iv_load_policy=3&disablekb=1&fs=0' +
+        '&start=' + start + '&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
+      var old = document.getElementById('player');
+      old.parentNode.replaceChild(frame, old);
+
       window.onYouTubeIframeAPIReady = function () {
         player = new YT.Player('player', {
-          width: '100%',
-          height: '100%',
-          videoId: videoId,
-          playerVars: {
-            autoplay: 1, controls: 0, playsinline: 1, rel: 0, modestbranding: 1,
-            iv_load_policy: 3, disablekb: 1, fs: 0, start: start, origin: location.origin
-          },
           events: {
             onReady: function (e) {
               e.target.unMute();
@@ -109,6 +138,7 @@
 
       var tag = document.createElement('script');
       tag.src = 'https://www.youtube.com/iframe_api';
+      tag.async = true;
       tag.onerror = function () { send({ type: 'error', message: 'Could not reach YouTube' }); };
       document.head.appendChild(tag);
     }
